@@ -1,102 +1,6 @@
 {
-  "updated": "2026-12-02T09:14:42.592542+00:00",
+  "updated": "2026-12-03T11:50:55.919330+00:00",
   "matches": [
-    {
-      "id": 560663,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 13,
-      "homeTeam": "Liverpool FC",
-      "homeCrest": "logos/Liverpool_FC.png",
-      "awayTeam": "Sunderland AFC",
-      "awayCrest": "logos/Sunderland_AFC.png",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560664,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 13,
-      "homeTeam": "Hull City AFC",
-      "homeCrest": "logos/Hull_City_AFC.png",
-      "awayTeam": "Nottingham Forest FC",
-      "awayCrest": "logos/Nottingham_Forest_FC.png",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560665,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 13,
-      "homeTeam": "Chelsea FC",
-      "homeCrest": "logos/Chelsea_FC.png",
-      "awayTeam": "Crystal Palace FC",
-      "awayCrest": "logos/Crystal_Palace_FC.png",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560669,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 13,
-      "homeTeam": "Manchester City FC",
-      "homeCrest": "logos/Manchester_City_FC.png",
-      "awayTeam": "Leeds United FC",
-      "awayCrest": "logos/Leeds_United_FC.png",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560666,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 13,
-      "homeTeam": "Aston Villa FC",
-      "homeCrest": "logos/Aston_Villa_FC.png",
-      "awayTeam": "Everton FC",
-      "awayCrest": "logos/Everton_FC.png",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560667,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 13,
-      "homeTeam": "Brentford FC",
-      "homeCrest": "logos/Brentford_FC.png",
-      "awayTeam": "Arsenal FC",
-      "awayCrest": "logos/Arsenal_FC.png",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560670,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 13,
-      "homeTeam": "Newcastle United FC",
-      "homeCrest": "logos/Newcastle_United_FC.png",
-      "awayTeam": "Manchester United FC",
-      "awayCrest": "logos/Manchester_United_FC.png",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560671,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 13,
-      "homeTeam": "AFC Bournemouth",
-      "homeCrest": "logos/AFC_Bournemouth.png",
-      "awayTeam": "Brighton & Hove Albion FC",
-      "awayCrest": "logos/Brighton___Hove_Albion_FC.png",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED"
-    },
     {
       "id": 560662,
       "compCode": "PL",
@@ -8592,30 +8496,6 @@
       "awayCrest": "logos/Parma_Calcio_1913.png",
       "utcDate": "2027-05-30T00:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 564855,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 23,
-      "homeTeam": "Real Sociedad de F\u00fatbol",
-      "homeCrest": "logos/Real_Sociedad_de_F\u00fatbol.png",
-      "awayTeam": "Real Madrid CF",
-      "awayCrest": "logos/Real_Madrid_CF.png",
-      "utcDate": "2026-12-02T18:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 564857,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 23,
-      "homeTeam": "FC Barcelona",
-      "homeCrest": "logos/FC_Barcelona.png",
-      "awayTeam": "Club Atl\u00e9tico de Madrid",
-      "awayCrest": "logos/Club_Atl\u00e9tico_de_Madrid.png",
-      "utcDate": "2026-12-02T20:30:00Z",
-      "status": "TIMED"
     },
     {
       "id": 564770,
