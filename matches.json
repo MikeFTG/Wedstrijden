@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:15:58.240368+00:00",
+  "updated": "2026-12-04T23:24:18.731843+00:00",
   "matches": [
     {
       "id": 560676,
@@ -3002,18 +3002,6 @@
       "status": "TIMED"
     },
     {
-      "id": 565882,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 12,
-      "homeTeam": "FC Bayern M\u00fcnchen",
-      "homeCrest": "logos/FC_Bayern_M\u00fcnchen.png",
-      "awayTeam": "SC Paderborn 07",
-      "awayCrest": "logos/SC_Paderborn_07.png",
-      "utcDate": "2026-12-04T19:30:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 565875,
       "compCode": "BL1",
       "compName": "Bundesliga",
@@ -5483,18 +5471,6 @@
       "awayTeam": "SC Paderborn 07",
       "awayCrest": "logos/SC_Paderborn_07.png",
       "utcDate": "2027-05-22T13:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 558502,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 14,
-      "homeTeam": "Bologna FC 1909",
-      "homeCrest": "logos/Bologna_FC_1909.png",
-      "awayTeam": "AS Roma",
-      "awayCrest": "logos/AS_Roma.png",
-      "utcDate": "2026-12-04T19:45:00Z",
       "status": "TIMED"
     },
     {
@@ -8486,18 +8462,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 564770,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 15,
-      "homeTeam": "Deportivo Alav\u00e9s",
-      "homeCrest": "logos/Deportivo_Alav\u00e9s.png",
-      "awayTeam": "RCD Espanyol de Barcelona",
-      "awayCrest": "logos/RCD_Espanyol_de_Barcelona.png",
-      "utcDate": "2026-12-04T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 564772,
       "compCode": "PD",
       "compName": "La Liga",
@@ -11354,18 +11318,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 559609,
-      "compCode": "FL1",
-      "compName": "Ligue 1",
-      "matchday": 13,
-      "homeTeam": "Toulouse FC",
-      "homeCrest": "logos/Toulouse_FC.png",
-      "awayTeam": "Paris Saint-Germain FC",
-      "awayCrest": "logos/Paris_Saint-Germain_FC.png",
-      "utcDate": "2026-12-04T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 559606,
       "compCode": "FL1",
       "compName": "Ligue 1",
@@ -13727,18 +13679,6 @@
       "awayTeam": "OGC Nice",
       "awayCrest": "logos/OGC_Nice.png",
       "utcDate": "2027-05-29T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 561979,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 19,
-      "homeTeam": "Sheffield United FC",
-      "homeCrest": "logos/Sheffield_United_FC.png",
-      "awayTeam": "West Ham United FC",
-      "awayCrest": "logos/West_Ham_United_FC.png",
-      "utcDate": "2026-12-04T20:00:00Z",
       "status": "SCHEDULED"
     },
     {
@@ -17760,18 +17700,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T12:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567365,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 13,
-      "homeTeam": "Sporting Clube de Portugal",
-      "homeCrest": "logos/Sporting_Clube_de_Portugal.png",
-      "awayTeam": "CS Mar\u00edtimo",
-      "awayCrest": "logos/CS_Mar\u00edtimo.png",
-      "utcDate": "2026-12-04T20:15:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567369,
