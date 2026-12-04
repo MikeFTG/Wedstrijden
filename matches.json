@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-03T11:50:55.919330+00:00",
+  "updated": "2026-12-04T07:27:35.816550+00:00",
   "matches": [
-    {
-      "id": 560662,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 13,
-      "homeTeam": "Tottenham Hotspur FC",
-      "homeCrest": "logos/Tottenham_Hotspur_FC.png",
-      "awayTeam": "Fulham FC",
-      "awayCrest": "logos/Fulham_FC.png",
-      "utcDate": "2026-12-03T20:00:00Z",
-      "status": "TIMED"
-    },
     {
       "id": 560676,
       "compCode": "PL",
