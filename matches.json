@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-05T04:34:29.297449+00:00",
+  "updated": "2026-12-05T13:56:50.773422+00:00",
   "matches": [
-    {
-      "id": 560676,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 14,
-      "homeTeam": "Chelsea FC",
-      "homeCrest": "logos/Chelsea_FC.png",
-      "awayTeam": "Liverpool FC",
-      "awayCrest": "logos/Liverpool_FC.png",
-      "utcDate": "2026-12-05T12:30:00Z",
-      "status": "TIMED"
-    },
     {
       "id": 560673,
       "compCode": "PL",
@@ -8462,18 +8450,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 564772,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 15,
-      "homeTeam": "Real Racing Club de Santander",
-      "homeCrest": "logos/Real_Racing_Club_de_Santander.png",
-      "awayTeam": "RC Deportivo La Coru\u00f1a",
-      "awayCrest": "logos/RC_Deportivo_La_Coru\u00f1a.png",
-      "utcDate": "2026-12-05T13:00:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 564777,
       "compCode": "PD",
       "compName": "La Liga",
@@ -13679,54 +13655,6 @@
       "awayTeam": "OGC Nice",
       "awayCrest": "logos/OGC_Nice.png",
       "utcDate": "2027-05-29T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 561977,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 19,
-      "homeTeam": "Bristol City FC",
-      "homeCrest": "logos/Bristol_City_FC.png",
-      "awayTeam": "Swansea City AFC",
-      "awayCrest": "logos/Swansea_City_AFC.png",
-      "utcDate": "2026-12-05T12:30:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 561983,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 19,
-      "homeTeam": "Bolton Wanderers FC",
-      "homeCrest": "logos/Bolton_Wanderers_FC.png",
-      "awayTeam": "Blackburn Rovers FC",
-      "awayCrest": "logos/Blackburn_Rovers_FC.png",
-      "utcDate": "2026-12-05T12:30:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 561984,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 19,
-      "homeTeam": "Watford FC",
-      "homeCrest": "logos/Watford_FC.png",
-      "awayTeam": "Millwall FC",
-      "awayCrest": "logos/Millwall_FC.png",
-      "utcDate": "2026-12-05T12:30:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 561988,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 19,
-      "homeTeam": "Middlesbrough FC",
-      "homeCrest": "logos/Middlesbrough_FC.png",
-      "awayTeam": "Derby County FC",
-      "awayCrest": "logos/Derby_County_FC.png",
-      "utcDate": "2026-12-05T12:30:00Z",
       "status": "SCHEDULED"
     },
     {
