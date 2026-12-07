@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:25:53.893639+00:00",
+  "updated": "2026-12-07T01:21:56.254880+00:00",
   "matches": [
     {
       "id": 560686,
@@ -5258,18 +5258,6 @@
       "status": "TIMED"
     },
     {
-      "id": 558505,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 14,
-      "homeTeam": "AC Milan",
-      "homeCrest": "logos/AC_Milan.png",
-      "awayTeam": "Parma Calcio 1913",
-      "awayCrest": "logos/Parma_Calcio_1913.png",
-      "utcDate": "2026-12-06T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 558506,
       "compCode": "SA",
       "compName": "Serie A",
@@ -8174,18 +8162,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 564771,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 15,
-      "homeTeam": "Club Atl\u00e9tico de Madrid",
-      "homeCrest": "logos/Club_Atl\u00e9tico_de_Madrid.png",
-      "awayTeam": "Real Betis Balompi\u00e9",
-      "awayCrest": "logos/Real_Betis_Balompi\u00e9.png",
-      "utcDate": "2026-12-06T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 564769,
       "compCode": "PD",
       "compName": "La Liga",
@@ -8450,28 +8426,16 @@
       "status": "TIMED"
     },
     {
-      "id": 564798,
+      "id": 564807,
       "compCode": "PD",
       "compName": "La Liga",
       "matchday": 18,
-      "homeTeam": "Real Madrid CF",
-      "homeCrest": "logos/Real_Madrid_CF.png",
-      "awayTeam": "Getafe CF",
-      "awayCrest": "logos/Getafe_CF.png",
-      "utcDate": "2027-01-03T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564799,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 18,
-      "homeTeam": "Real Sociedad de F\u00fatbol",
-      "homeCrest": "logos/Real_Sociedad_de_F\u00fatbol.png",
-      "awayTeam": "CA Osasuna",
-      "awayCrest": "logos/CA_Osasuna.png",
-      "utcDate": "2027-01-03T00:00:00Z",
-      "status": "SCHEDULED"
+      "homeTeam": "Rayo Vallecano de Madrid",
+      "homeCrest": "logos/Rayo_Vallecano_de_Madrid.png",
+      "awayTeam": "Club Atl\u00e9tico de Madrid",
+      "awayCrest": "logos/Club_Atl\u00e9tico_de_Madrid.png",
+      "utcDate": "2027-01-02T13:00:00Z",
+      "status": "TIMED"
     },
     {
       "id": 564800,
@@ -8482,56 +8446,20 @@
       "homeCrest": "logos/Levante_UD.png",
       "awayTeam": "Valencia CF",
       "awayCrest": "logos/Valencia_CF.png",
-      "utcDate": "2027-01-03T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-02T15:15:00Z",
+      "status": "TIMED"
     },
     {
-      "id": 564801,
+      "id": 564799,
       "compCode": "PD",
       "compName": "La Liga",
       "matchday": 18,
-      "homeTeam": "Real Racing Club de Santander",
-      "homeCrest": "logos/Real_Racing_Club_de_Santander.png",
-      "awayTeam": "Athletic Club",
-      "awayCrest": "logos/Athletic_Club.png",
-      "utcDate": "2027-01-03T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564802,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 18,
-      "homeTeam": "M\u00e1laga CF",
-      "homeCrest": "logos/M\u00e1laga_CF.png",
-      "awayTeam": "Elche CF",
-      "awayCrest": "logos/Elche_CF.png",
-      "utcDate": "2027-01-03T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564803,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 18,
-      "homeTeam": "Real Betis Balompi\u00e9",
-      "homeCrest": "logos/Real_Betis_Balompi\u00e9.png",
-      "awayTeam": "Deportivo Alav\u00e9s",
-      "awayCrest": "logos/Deportivo_Alav\u00e9s.png",
-      "utcDate": "2027-01-03T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564804,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 18,
-      "homeTeam": "RC Celta de Vigo",
-      "homeCrest": "logos/RC_Celta_de_Vigo.png",
-      "awayTeam": "RC Deportivo La Coru\u00f1a",
-      "awayCrest": "logos/RC_Deportivo_La_Coru\u00f1a.png",
-      "utcDate": "2027-01-03T00:00:00Z",
-      "status": "SCHEDULED"
+      "homeTeam": "Real Sociedad de F\u00fatbol",
+      "homeCrest": "logos/Real_Sociedad_de_F\u00fatbol.png",
+      "awayTeam": "CA Osasuna",
+      "awayCrest": "logos/CA_Osasuna.png",
+      "utcDate": "2027-01-02T17:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 564805,
@@ -8542,8 +8470,8 @@
       "homeCrest": "logos/RCD_Espanyol_de_Barcelona.png",
       "awayTeam": "FC Barcelona",
       "awayCrest": "logos/FC_Barcelona.png",
-      "utcDate": "2027-01-03T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED"
     },
     {
       "id": 564806,
@@ -8554,20 +8482,68 @@
       "homeCrest": "logos/Villarreal_CF.png",
       "awayTeam": "Sevilla FC",
       "awayCrest": "logos/Sevilla_FC.png",
-      "utcDate": "2027-01-03T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-03T13:00:00Z",
+      "status": "TIMED"
     },
     {
-      "id": 564807,
+      "id": 564798,
       "compCode": "PD",
       "compName": "La Liga",
       "matchday": 18,
-      "homeTeam": "Rayo Vallecano de Madrid",
-      "homeCrest": "logos/Rayo_Vallecano_de_Madrid.png",
-      "awayTeam": "Club Atl\u00e9tico de Madrid",
-      "awayCrest": "logos/Club_Atl\u00e9tico_de_Madrid.png",
-      "utcDate": "2027-01-03T00:00:00Z",
-      "status": "SCHEDULED"
+      "homeTeam": "Real Madrid CF",
+      "homeCrest": "logos/Real_Madrid_CF.png",
+      "awayTeam": "Getafe CF",
+      "awayCrest": "logos/Getafe_CF.png",
+      "utcDate": "2027-01-03T15:15:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564801,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 18,
+      "homeTeam": "Real Racing Club de Santander",
+      "homeCrest": "logos/Real_Racing_Club_de_Santander.png",
+      "awayTeam": "Athletic Club",
+      "awayCrest": "logos/Athletic_Club.png",
+      "utcDate": "2027-01-03T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564802,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 18,
+      "homeTeam": "M\u00e1laga CF",
+      "homeCrest": "logos/M\u00e1laga_CF.png",
+      "awayTeam": "Elche CF",
+      "awayCrest": "logos/Elche_CF.png",
+      "utcDate": "2027-01-03T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564804,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 18,
+      "homeTeam": "RC Celta de Vigo",
+      "homeCrest": "logos/RC_Celta_de_Vigo.png",
+      "awayTeam": "RC Deportivo La Coru\u00f1a",
+      "awayCrest": "logos/RC_Deportivo_La_Coru\u00f1a.png",
+      "utcDate": "2027-01-03T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564803,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 18,
+      "homeTeam": "Real Betis Balompi\u00e9",
+      "homeCrest": "logos/Real_Betis_Balompi\u00e9.png",
+      "awayTeam": "Deportivo Alav\u00e9s",
+      "awayCrest": "logos/Deportivo_Alav\u00e9s.png",
+      "utcDate": "2027-01-04T20:00:00Z",
+      "status": "TIMED"
     },
     {
       "id": 564808,
@@ -10944,18 +10920,6 @@
       "awayCrest": "logos/Valencia_CF.png",
       "utcDate": "2027-05-30T00:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 559607,
-      "compCode": "FL1",
-      "compName": "Ligue 1",
-      "matchday": 13,
-      "homeTeam": "Olympique de Marseille",
-      "homeCrest": "logos/Olympique_de_Marseille.png",
-      "awayTeam": "OGC Nice",
-      "awayCrest": "logos/OGC_Nice.png",
-      "utcDate": "2026-12-06T19:45:00Z",
-      "status": "TIMED"
     },
     {
       "id": 559602,
@@ -17112,18 +17076,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T12:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567373,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 13,
-      "homeTeam": "FC Famalic\u00e3o",
-      "homeCrest": "logos/FC_Famalic\u00e3o.png",
-      "awayTeam": "Acad\u00e9mico de Viseu FC",
-      "awayCrest": "logos/Acad\u00e9mico_de_Viseu_FC.png",
-      "utcDate": "2026-12-06T20:30:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567367,
