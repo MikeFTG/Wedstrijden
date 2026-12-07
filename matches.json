@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:07:24.918560+00:00",
+  "updated": "2026-12-07T23:55:23.349333+00:00",
   "matches": [
     {
       "id": 560686,
@@ -5258,30 +5258,6 @@
       "status": "TIMED"
     },
     {
-      "id": 558506,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 14,
-      "homeTeam": "Venezia FC",
-      "homeCrest": "logos/Venezia_FC.png",
-      "awayTeam": "US Sassuolo Calcio",
-      "awayCrest": "logos/US_Sassuolo_Calcio.png",
-      "utcDate": "2026-12-07T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 558503,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 14,
-      "homeTeam": "ACF Fiorentina",
-      "homeCrest": "logos/ACF_Fiorentina.png",
-      "awayTeam": "Cagliari Calcio",
-      "awayCrest": "logos/Cagliari_Calcio.png",
-      "utcDate": "2026-12-07T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 558491,
       "compCode": "SA",
       "compName": "Serie A",
@@ -8160,18 +8136,6 @@
       "awayCrest": "logos/Parma_Calcio_1913.png",
       "utcDate": "2027-05-30T00:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 564769,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 15,
-      "homeTeam": "Sevilla FC",
-      "homeCrest": "logos/Sevilla_FC.png",
-      "awayTeam": "M\u00e1laga CF",
-      "awayCrest": "logos/M\u00e1laga_CF.png",
-      "utcDate": "2026-12-07T20:00:00Z",
-      "status": "TIMED"
     },
     {
       "id": 564698,
@@ -17076,18 +17040,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T12:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567367,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 13,
-      "homeTeam": "FC Alverca",
-      "homeCrest": "logos/FC_Alverca.png",
-      "awayTeam": "Moreirense FC",
-      "awayCrest": "logos/Moreirense_FC.png",
-      "utcDate": "2026-12-07T20:15:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567375,
