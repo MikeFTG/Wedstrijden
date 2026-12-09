@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:00:54.747610+00:00",
+  "updated": "2026-12-09T21:28:14.869149+00:00",
   "matches": [
     {
       "id": 560686,
@@ -8138,18 +8138,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 564698,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 8,
-      "homeTeam": "Rayo Vallecano de Madrid",
-      "homeCrest": "logos/Rayo_Vallecano_de_Madrid.png",
-      "awayTeam": "Athletic Club",
-      "awayCrest": "logos/Athletic_Club.png",
-      "utcDate": "2026-12-09T19:00:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 564783,
       "compCode": "PD",
       "compName": "La Liga",
@@ -13151,54 +13139,6 @@
       "awayTeam": "OGC Nice",
       "awayCrest": "logos/OGC_Nice.png",
       "utcDate": "2027-05-29T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 561998,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 20,
-      "homeTeam": "Preston North End FC",
-      "homeCrest": "logos/Preston_North_End_FC.png",
-      "awayTeam": "Portsmouth FC",
-      "awayCrest": "logos/Portsmouth_FC.png",
-      "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 561999,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 20,
-      "homeTeam": "Lincoln City FC",
-      "homeCrest": "logos/Lincoln_City_FC.png",
-      "awayTeam": "Stoke City FC",
-      "awayCrest": "logos/Stoke_City_FC.png",
-      "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562000,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 20,
-      "homeTeam": "Derby County FC",
-      "homeCrest": "logos/Derby_County_FC.png",
-      "awayTeam": "Bristol City FC",
-      "awayCrest": "logos/Bristol_City_FC.png",
-      "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 561997,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 20,
-      "homeTeam": "Southampton FC",
-      "homeCrest": "logos/Southampton_FC.png",
-      "awayTeam": "Burnley FC",
-      "awayCrest": "logos/Burnley_FC.png",
-      "utcDate": "2026-12-09T20:00:00Z",
       "status": "SCHEDULED"
     },
     {
