@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:06:40.064281+00:00",
+  "updated": "2026-12-12T10:12:27.426302+00:00",
   "matches": [
     {
       "id": 560686,
@@ -2882,18 +2882,6 @@
       "status": "TIMED"
     },
     {
-      "id": 565888,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 13,
-      "homeTeam": "Hamburger SV",
-      "homeCrest": "logos/Hamburger_SV.png",
-      "awayTeam": "FC Schalke 04",
-      "awayCrest": "logos/FC_Schalke_04.png",
-      "utcDate": "2026-12-11T19:30:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 565884,
       "compCode": "BL1",
       "compName": "Bundesliga",
@@ -5255,18 +5243,6 @@
       "awayTeam": "SC Paderborn 07",
       "awayCrest": "logos/SC_Paderborn_07.png",
       "utcDate": "2027-05-22T13:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 558491,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 15,
-      "homeTeam": "Udinese Calcio",
-      "homeCrest": "logos/Udinese_Calcio.png",
-      "awayTeam": "Frosinone Calcio",
-      "awayCrest": "logos/Frosinone_Calcio.png",
-      "utcDate": "2026-12-11T19:45:00Z",
       "status": "TIMED"
     },
     {
@@ -8138,18 +8114,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 564783,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 16,
-      "homeTeam": "Elche CF",
-      "homeCrest": "logos/Elche_CF.png",
-      "awayTeam": "Sevilla FC",
-      "awayCrest": "logos/Sevilla_FC.png",
-      "utcDate": "2026-12-11T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 564782,
       "compCode": "PD",
       "compName": "La Liga",
@@ -10874,18 +10838,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 559602,
-      "compCode": "FL1",
-      "compName": "Ligue 1",
-      "matchday": 14,
-      "homeTeam": "AJ Auxerre",
-      "homeCrest": "logos/AJ_Auxerre.png",
-      "awayTeam": "Toulouse FC",
-      "awayCrest": "logos/Toulouse_FC.png",
-      "utcDate": "2026-12-11T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 559596,
       "compCode": "FL1",
       "compName": "Ligue 1",
@@ -13139,18 +13091,6 @@
       "awayTeam": "OGC Nice",
       "awayCrest": "logos/OGC_Nice.png",
       "utcDate": "2027-05-29T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562006,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 21,
-      "homeTeam": "Bolton Wanderers FC",
-      "homeCrest": "logos/Bolton_Wanderers_FC.png",
-      "awayTeam": "Wrexham AFC",
-      "awayCrest": "logos/Wrexham_AFC.png",
-      "utcDate": "2026-12-11T20:00:00Z",
       "status": "SCHEDULED"
     },
     {
@@ -16884,18 +16824,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T12:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567375,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 14,
-      "homeTeam": "Acad\u00e9mico de Viseu FC",
-      "homeCrest": "logos/Acad\u00e9mico_de_Viseu_FC.png",
-      "awayTeam": "FC Arouca",
-      "awayCrest": "logos/FC_Arouca.png",
-      "utcDate": "2026-12-11T20:15:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567380,
