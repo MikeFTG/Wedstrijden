@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-13T16:20:33.342890+00:00",
+  "updated": "2026-12-14T06:35:57.179215+00:00",
   "matches": [
-    {
-      "id": 560687,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 15,
-      "homeTeam": "Coventry City FC",
-      "homeCrest": "logos/Coventry_City_FC.png",
-      "awayTeam": "Aston Villa FC",
-      "awayCrest": "logos/Aston_Villa_FC.png",
-      "utcDate": "2026-12-13T16:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560683,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 15,
-      "homeTeam": "Crystal Palace FC",
-      "homeCrest": "logos/Crystal_Palace_FC.png",
-      "awayTeam": "Manchester United FC",
-      "awayCrest": "logos/Manchester_United_FC.png",
-      "utcDate": "2026-12-13T19:00:00Z",
-      "status": "TIMED"
-    },
     {
       "id": 560684,
       "compCode": "PL",
@@ -2798,30 +2774,6 @@
       "status": "TIMED"
     },
     {
-      "id": 565891,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 13,
-      "homeTeam": "TSG 1899 Hoffenheim",
-      "homeCrest": "logos/TSG_1899_Hoffenheim.png",
-      "awayTeam": "FC Bayern M\u00fcnchen",
-      "awayCrest": "logos/FC_Bayern_M\u00fcnchen.png",
-      "utcDate": "2026-12-13T16:30:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565885,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 13,
-      "homeTeam": "SV Werder Bremen",
-      "homeCrest": "logos/SV_Werder_Bremen.png",
-      "awayTeam": "Bayer 04 Leverkusen",
-      "awayCrest": "logos/Bayer_04_Leverkusen.png",
-      "utcDate": "2026-12-13T18:30:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 565894,
       "compCode": "BL1",
       "compName": "Bundesliga",
@@ -5087,30 +5039,6 @@
       "awayTeam": "SC Paderborn 07",
       "awayCrest": "logos/SC_Paderborn_07.png",
       "utcDate": "2027-05-22T13:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 558493,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 15,
-      "homeTeam": "Parma Calcio 1913",
-      "homeCrest": "logos/Parma_Calcio_1913.png",
-      "awayTeam": "ACF Fiorentina",
-      "awayCrest": "logos/ACF_Fiorentina.png",
-      "utcDate": "2026-12-13T17:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 558489,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 15,
-      "homeTeam": "SSC Napoli",
-      "homeCrest": "logos/SSC_Napoli.png",
-      "awayTeam": "AC Milan",
-      "awayCrest": "logos/AC_Milan.png",
-      "utcDate": "2026-12-13T19:45:00Z",
       "status": "TIMED"
     },
     {
@@ -7898,30 +7826,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 564786,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 16,
-      "homeTeam": "Real Sociedad de F\u00fatbol",
-      "homeCrest": "logos/Real_Sociedad_de_F\u00fatbol.png",
-      "awayTeam": "Getafe CF",
-      "awayCrest": "logos/Getafe_CF.png",
-      "utcDate": "2026-12-13T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 564780,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 16,
-      "homeTeam": "Real Madrid CF",
-      "homeCrest": "logos/Real_Madrid_CF.png",
-      "awayTeam": "CA Osasuna",
-      "awayCrest": "logos/CA_Osasuna.png",
-      "utcDate": "2026-12-13T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 564778,
       "compCode": "PD",
       "compName": "La Liga",
@@ -10548,18 +10452,6 @@
       "awayCrest": "logos/Valencia_CF.png",
       "utcDate": "2027-05-30T00:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 559594,
-      "compCode": "FL1",
-      "compName": "Ligue 1",
-      "matchday": 14,
-      "homeTeam": "Olympique Lyonnais",
-      "homeCrest": "logos/Olympique_Lyonnais.png",
-      "awayTeam": "Olympique de Marseille",
-      "awayCrest": "logos/Olympique_de_Marseille.png",
-      "utcDate": "2026-12-13T19:45:00Z",
-      "status": "TIMED"
     },
     {
       "id": 559587,
@@ -16320,30 +16212,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T12:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567378,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 14,
-      "homeTeam": "Vit\u00f3ria SC",
-      "homeCrest": "logos/Vit\u00f3ria_SC.png",
-      "awayTeam": "FC Alverca",
-      "awayCrest": "logos/FC_Alverca.png",
-      "utcDate": "2026-12-13T18:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 567382,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 14,
-      "homeTeam": "FC Porto",
-      "homeCrest": "logos/FC_Porto.png",
-      "awayTeam": "CF Estrela da Amadora",
-      "awayCrest": "logos/CF_Estrela_da_Amadora.png",
-      "utcDate": "2026-12-13T20:30:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567381,
