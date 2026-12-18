@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:24:06.229320+00:00",
+  "updated": "2026-12-18T23:02:20.804030+00:00",
   "matches": [
     {
       "id": 560695,
@@ -2762,18 +2762,6 @@
       "status": "TIMED"
     },
     {
-      "id": 565894,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 14,
-      "homeTeam": "FC Bayern M\u00fcnchen",
-      "homeCrest": "logos/FC_Bayern_M\u00fcnchen.png",
-      "awayTeam": "SV Werder Bremen",
-      "awayCrest": "logos/SV_Werder_Bremen.png",
-      "utcDate": "2026-12-18T19:30:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 565895,
       "compCode": "BL1",
       "compName": "Bundesliga",
@@ -5027,18 +5015,6 @@
       "awayTeam": "SC Paderborn 07",
       "awayCrest": "logos/SC_Paderborn_07.png",
       "utcDate": "2027-05-22T13:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 558486,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 16,
-      "homeTeam": "US Lecce",
-      "homeCrest": "logos/US_Lecce.png",
-      "awayTeam": "FC Internazionale Milano",
-      "awayCrest": "logos/FC_Internazionale_Milano.png",
-      "utcDate": "2026-12-18T19:45:00Z",
       "status": "TIMED"
     },
     {
@@ -12551,18 +12527,6 @@
       "awayTeam": "OGC Nice",
       "awayCrest": "logos/OGC_Nice.png",
       "utcDate": "2027-05-29T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562021,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 22,
-      "homeTeam": "West Bromwich Albion FC",
-      "homeCrest": "logos/West_Bromwich_Albion_FC.png",
-      "awayTeam": "Sheffield United FC",
-      "awayCrest": "logos/Sheffield_United_FC.png",
-      "utcDate": "2026-12-18T20:00:00Z",
       "status": "SCHEDULED"
     },
     {
