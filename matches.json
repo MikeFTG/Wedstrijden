@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:45:36.599376+00:00",
+  "updated": "2026-12-18T14:34:06.545779+00:00",
   "matches": [
     {
       "id": 560695,
@@ -3302,18 +3302,6 @@
       "status": "TIMED"
     },
     {
-      "id": 565938,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 19,
-      "homeTeam": "SV 07 Elversberg",
-      "homeCrest": "logos/SV_07_Elversberg.png",
-      "awayTeam": "Borussia M\u00f6nchengladbach",
-      "awayCrest": "logos/Borussia_M\u00f6nchengladbach.png",
-      "utcDate": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
       "id": 565939,
       "compCode": "BL1",
       "compName": "Bundesliga",
@@ -3322,8 +3310,20 @@
       "homeCrest": "logos/FC_Augsburg.png",
       "awayTeam": "Eintracht Frankfurt",
       "awayCrest": "logos/Eintracht_Frankfurt.png",
-      "utcDate": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-29T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565938,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 19,
+      "homeTeam": "SV 07 Elversberg",
+      "homeCrest": "logos/SV_07_Elversberg.png",
+      "awayTeam": "Borussia M\u00f6nchengladbach",
+      "awayCrest": "logos/Borussia_M\u00f6nchengladbach.png",
+      "utcDate": "2027-01-30T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565940,
@@ -3334,8 +3334,8 @@
       "homeCrest": "logos/1__FSV_Mainz_05.png",
       "awayTeam": "Hamburger SV",
       "awayCrest": "logos/Hamburger_SV.png",
-      "utcDate": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-30T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565941,
@@ -3346,32 +3346,8 @@
       "homeCrest": "logos/RB_Leipzig.png",
       "awayTeam": "SV Werder Bremen",
       "awayCrest": "logos/SV_Werder_Bremen.png",
-      "utcDate": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565942,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 19,
-      "homeTeam": "1. FC K\u00f6ln",
-      "homeCrest": "logos/1__FC_K\u00f6ln.png",
-      "awayTeam": "VfB Stuttgart",
-      "awayCrest": "logos/VfB_Stuttgart.png",
-      "utcDate": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565943,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 19,
-      "homeTeam": "1. FC Union Berlin",
-      "homeCrest": "logos/1__FC_Union_Berlin.png",
-      "awayTeam": "Bayer 04 Leverkusen",
-      "awayCrest": "logos/Bayer_04_Leverkusen.png",
-      "utcDate": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-30T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565944,
@@ -3382,20 +3358,8 @@
       "homeCrest": "logos/SC_Freiburg.png",
       "awayTeam": "SC Paderborn 07",
       "awayCrest": "logos/SC_Paderborn_07.png",
-      "utcDate": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565945,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 19,
-      "homeTeam": "Borussia Dortmund",
-      "homeCrest": "logos/Borussia_Dortmund.png",
-      "awayTeam": "TSG 1899 Hoffenheim",
-      "awayCrest": "logos/TSG_1899_Hoffenheim.png",
-      "utcDate": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-30T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565946,
@@ -3406,68 +3370,44 @@
       "homeCrest": "logos/FC_Bayern_M\u00fcnchen.png",
       "awayTeam": "FC Schalke 04",
       "awayCrest": "logos/FC_Schalke_04.png",
-      "utcDate": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-30T17:30:00Z",
+      "status": "TIMED"
     },
     {
-      "id": 565947,
+      "id": 565943,
       "compCode": "BL1",
       "compName": "Bundesliga",
-      "matchday": 20,
-      "homeTeam": "Eintracht Frankfurt",
-      "homeCrest": "logos/Eintracht_Frankfurt.png",
-      "awayTeam": "1. FSV Mainz 05",
-      "awayCrest": "logos/1__FSV_Mainz_05.png",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED"
+      "matchday": 19,
+      "homeTeam": "1. FC Union Berlin",
+      "homeCrest": "logos/1__FC_Union_Berlin.png",
+      "awayTeam": "Bayer 04 Leverkusen",
+      "awayCrest": "logos/Bayer_04_Leverkusen.png",
+      "utcDate": "2027-01-31T14:30:00Z",
+      "status": "TIMED"
     },
     {
-      "id": 565948,
+      "id": 565945,
       "compCode": "BL1",
       "compName": "Bundesliga",
-      "matchday": 20,
-      "homeTeam": "Borussia M\u00f6nchengladbach",
-      "homeCrest": "logos/Borussia_M\u00f6nchengladbach.png",
-      "awayTeam": "SC Freiburg",
-      "awayCrest": "logos/SC_Freiburg.png",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED"
+      "matchday": 19,
+      "homeTeam": "Borussia Dortmund",
+      "homeCrest": "logos/Borussia_Dortmund.png",
+      "awayTeam": "TSG 1899 Hoffenheim",
+      "awayCrest": "logos/TSG_1899_Hoffenheim.png",
+      "utcDate": "2027-01-31T16:30:00Z",
+      "status": "TIMED"
     },
     {
-      "id": 565949,
+      "id": 565942,
       "compCode": "BL1",
       "compName": "Bundesliga",
-      "matchday": 20,
-      "homeTeam": "FC Schalke 04",
-      "homeCrest": "logos/FC_Schalke_04.png",
-      "awayTeam": "1. FC Union Berlin",
-      "awayCrest": "logos/1__FC_Union_Berlin.png",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565950,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 20,
-      "homeTeam": "Hamburger SV",
-      "homeCrest": "logos/Hamburger_SV.png",
-      "awayTeam": "RB Leipzig",
-      "awayCrest": "logos/RB_Leipzig.png",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565951,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 20,
-      "homeTeam": "Bayer 04 Leverkusen",
-      "homeCrest": "logos/Bayer_04_Leverkusen.png",
-      "awayTeam": "FC Augsburg",
-      "awayCrest": "logos/FC_Augsburg.png",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED"
+      "matchday": 19,
+      "homeTeam": "1. FC K\u00f6ln",
+      "homeCrest": "logos/1__FC_K\u00f6ln.png",
+      "awayTeam": "VfB Stuttgart",
+      "awayCrest": "logos/VfB_Stuttgart.png",
+      "utcDate": "2027-01-31T18:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565952,
@@ -3478,8 +3418,56 @@
       "homeCrest": "logos/SV_Werder_Bremen.png",
       "awayTeam": "1. FC K\u00f6ln",
       "awayCrest": "logos/1__FC_K\u00f6ln.png",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-05T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565947,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 20,
+      "homeTeam": "Eintracht Frankfurt",
+      "homeCrest": "logos/Eintracht_Frankfurt.png",
+      "awayTeam": "1. FSV Mainz 05",
+      "awayCrest": "logos/1__FSV_Mainz_05.png",
+      "utcDate": "2027-02-06T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565948,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 20,
+      "homeTeam": "Borussia M\u00f6nchengladbach",
+      "homeCrest": "logos/Borussia_M\u00f6nchengladbach.png",
+      "awayTeam": "SC Freiburg",
+      "awayCrest": "logos/SC_Freiburg.png",
+      "utcDate": "2027-02-06T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565949,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 20,
+      "homeTeam": "FC Schalke 04",
+      "homeCrest": "logos/FC_Schalke_04.png",
+      "awayTeam": "1. FC Union Berlin",
+      "awayCrest": "logos/1__FC_Union_Berlin.png",
+      "utcDate": "2027-02-06T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565951,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 20,
+      "homeTeam": "Bayer 04 Leverkusen",
+      "homeCrest": "logos/Bayer_04_Leverkusen.png",
+      "awayTeam": "FC Augsburg",
+      "awayCrest": "logos/FC_Augsburg.png",
+      "utcDate": "2027-02-06T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565953,
@@ -3490,8 +3478,20 @@
       "homeCrest": "logos/VfB_Stuttgart.png",
       "awayTeam": "TSG 1899 Hoffenheim",
       "awayCrest": "logos/TSG_1899_Hoffenheim.png",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-06T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565950,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 20,
+      "homeTeam": "Hamburger SV",
+      "homeCrest": "logos/Hamburger_SV.png",
+      "awayTeam": "RB Leipzig",
+      "awayCrest": "logos/RB_Leipzig.png",
+      "utcDate": "2027-02-06T17:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565954,
@@ -3502,8 +3502,8 @@
       "homeCrest": "logos/FC_Bayern_M\u00fcnchen.png",
       "awayTeam": "SV 07 Elversberg",
       "awayCrest": "logos/SV_07_Elversberg.png",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-07T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565955,
@@ -3514,44 +3514,8 @@
       "homeCrest": "logos/SC_Paderborn_07.png",
       "awayTeam": "Borussia Dortmund",
       "awayCrest": "logos/Borussia_Dortmund.png",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565956,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 21,
-      "homeTeam": "1. FC K\u00f6ln",
-      "homeCrest": "logos/1__FC_K\u00f6ln.png",
-      "awayTeam": "Hamburger SV",
-      "awayCrest": "logos/Hamburger_SV.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565957,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 21,
-      "homeTeam": "1. FSV Mainz 05",
-      "homeCrest": "logos/1__FSV_Mainz_05.png",
-      "awayTeam": "Borussia M\u00f6nchengladbach",
-      "awayCrest": "logos/Borussia_M\u00f6nchengladbach.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565958,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 21,
-      "homeTeam": "1. FC Union Berlin",
-      "homeCrest": "logos/1__FC_Union_Berlin.png",
-      "awayTeam": "FC Bayern M\u00fcnchen",
-      "awayCrest": "logos/FC_Bayern_M\u00fcnchen.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-07T16:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565959,
@@ -3562,8 +3526,32 @@
       "homeCrest": "logos/SV_07_Elversberg.png",
       "awayTeam": "FC Schalke 04",
       "awayCrest": "logos/FC_Schalke_04.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-12T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565957,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 21,
+      "homeTeam": "1. FSV Mainz 05",
+      "homeCrest": "logos/1__FSV_Mainz_05.png",
+      "awayTeam": "Borussia M\u00f6nchengladbach",
+      "awayCrest": "logos/Borussia_M\u00f6nchengladbach.png",
+      "utcDate": "2027-02-13T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565958,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 21,
+      "homeTeam": "1. FC Union Berlin",
+      "homeCrest": "logos/1__FC_Union_Berlin.png",
+      "awayTeam": "FC Bayern M\u00fcnchen",
+      "awayCrest": "logos/FC_Bayern_M\u00fcnchen.png",
+      "utcDate": "2027-02-13T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565960,
@@ -3574,8 +3562,8 @@
       "homeCrest": "logos/Borussia_Dortmund.png",
       "awayTeam": "VfB Stuttgart",
       "awayCrest": "logos/VfB_Stuttgart.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-13T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565961,
@@ -3586,32 +3574,8 @@
       "homeCrest": "logos/TSG_1899_Hoffenheim.png",
       "awayTeam": "SC Paderborn 07",
       "awayCrest": "logos/SC_Paderborn_07.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565962,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 21,
-      "homeTeam": "SC Freiburg",
-      "homeCrest": "logos/SC_Freiburg.png",
-      "awayTeam": "Eintracht Frankfurt",
-      "awayCrest": "logos/Eintracht_Frankfurt.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565963,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 21,
-      "homeTeam": "FC Augsburg",
-      "homeCrest": "logos/FC_Augsburg.png",
-      "awayTeam": "SV Werder Bremen",
-      "awayCrest": "logos/SV_Werder_Bremen.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-13T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565964,
@@ -3622,8 +3586,44 @@
       "homeCrest": "logos/RB_Leipzig.png",
       "awayTeam": "Bayer 04 Leverkusen",
       "awayCrest": "logos/Bayer_04_Leverkusen.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-13T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565956,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 21,
+      "homeTeam": "1. FC K\u00f6ln",
+      "homeCrest": "logos/1__FC_K\u00f6ln.png",
+      "awayTeam": "Hamburger SV",
+      "awayCrest": "logos/Hamburger_SV.png",
+      "utcDate": "2027-02-13T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565963,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 21,
+      "homeTeam": "FC Augsburg",
+      "homeCrest": "logos/FC_Augsburg.png",
+      "awayTeam": "SV Werder Bremen",
+      "awayCrest": "logos/SV_Werder_Bremen.png",
+      "utcDate": "2027-02-14T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565962,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 21,
+      "homeTeam": "SC Freiburg",
+      "homeCrest": "logos/SC_Freiburg.png",
+      "awayTeam": "Eintracht Frankfurt",
+      "awayCrest": "logos/Eintracht_Frankfurt.png",
+      "utcDate": "2027-02-14T16:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565965,
@@ -3634,8 +3634,8 @@
       "homeCrest": "logos/FC_Schalke_04.png",
       "awayTeam": "SC Freiburg",
       "awayCrest": "logos/SC_Freiburg.png",
-      "utcDate": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-19T19:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565966,
@@ -3646,20 +3646,8 @@
       "homeCrest": "logos/VfB_Stuttgart.png",
       "awayTeam": "SC Paderborn 07",
       "awayCrest": "logos/SC_Paderborn_07.png",
-      "utcDate": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565967,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 22,
-      "homeTeam": "Borussia M\u00f6nchengladbach",
-      "homeCrest": "logos/Borussia_M\u00f6nchengladbach.png",
-      "awayTeam": "1. FC K\u00f6ln",
-      "awayCrest": "logos/1__FC_K\u00f6ln.png",
-      "utcDate": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-20T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565968,
@@ -3670,44 +3658,8 @@
       "homeCrest": "logos/SV_Werder_Bremen.png",
       "awayTeam": "Borussia Dortmund",
       "awayCrest": "logos/Borussia_Dortmund.png",
-      "utcDate": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565969,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 22,
-      "homeTeam": "Hamburger SV",
-      "homeCrest": "logos/Hamburger_SV.png",
-      "awayTeam": "TSG 1899 Hoffenheim",
-      "awayCrest": "logos/TSG_1899_Hoffenheim.png",
-      "utcDate": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565970,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 22,
-      "homeTeam": "Bayer 04 Leverkusen",
-      "homeCrest": "logos/Bayer_04_Leverkusen.png",
-      "awayTeam": "1. FSV Mainz 05",
-      "awayCrest": "logos/1__FSV_Mainz_05.png",
-      "utcDate": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 565971,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 22,
-      "homeTeam": "Eintracht Frankfurt",
-      "homeCrest": "logos/Eintracht_Frankfurt.png",
-      "awayTeam": "RB Leipzig",
-      "awayCrest": "logos/RB_Leipzig.png",
-      "utcDate": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-20T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565972,
@@ -3718,8 +3670,8 @@
       "homeCrest": "logos/FC_Bayern_M\u00fcnchen.png",
       "awayTeam": "FC Augsburg",
       "awayCrest": "logos/FC_Augsburg.png",
-      "utcDate": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-20T14:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565973,
@@ -3730,8 +3682,56 @@
       "homeCrest": "logos/SV_07_Elversberg.png",
       "awayTeam": "1. FC Union Berlin",
       "awayCrest": "logos/1__FC_Union_Berlin.png",
-      "utcDate": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-02-20T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565971,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 22,
+      "homeTeam": "Eintracht Frankfurt",
+      "homeCrest": "logos/Eintracht_Frankfurt.png",
+      "awayTeam": "RB Leipzig",
+      "awayCrest": "logos/RB_Leipzig.png",
+      "utcDate": "2027-02-20T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565967,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 22,
+      "homeTeam": "Borussia M\u00f6nchengladbach",
+      "homeCrest": "logos/Borussia_M\u00f6nchengladbach.png",
+      "awayTeam": "1. FC K\u00f6ln",
+      "awayCrest": "logos/1__FC_K\u00f6ln.png",
+      "utcDate": "2027-02-21T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565969,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 22,
+      "homeTeam": "Hamburger SV",
+      "homeCrest": "logos/Hamburger_SV.png",
+      "awayTeam": "TSG 1899 Hoffenheim",
+      "awayCrest": "logos/TSG_1899_Hoffenheim.png",
+      "utcDate": "2027-02-21T16:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 565970,
+      "compCode": "BL1",
+      "compName": "Bundesliga",
+      "matchday": 22,
+      "homeTeam": "Bayer 04 Leverkusen",
+      "homeCrest": "logos/Bayer_04_Leverkusen.png",
+      "awayTeam": "1. FSV Mainz 05",
+      "awayCrest": "logos/1__FSV_Mainz_05.png",
+      "utcDate": "2027-02-21T18:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 565974,
