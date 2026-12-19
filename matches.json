@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:46:10.913831+00:00",
+  "updated": "2026-12-19T20:45:47.011966+00:00",
   "matches": [
     {
       "id": 560693,
@@ -4898,18 +4898,6 @@
       "status": "TIMED"
     },
     {
-      "id": 558481,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 16,
-      "homeTeam": "AS Roma",
-      "homeCrest": "logos/AS_Roma.png",
-      "awayTeam": "Juventus FC",
-      "awayCrest": "logos/Juventus_FC.png",
-      "utcDate": "2026-12-19T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 558484,
       "compCode": "SA",
       "compName": "Serie A",
@@ -7608,18 +7596,6 @@
       "awayCrest": "logos/Parma_Calcio_1913.png",
       "utcDate": "2027-05-30T00:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 564793,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 17,
-      "homeTeam": "FC Barcelona",
-      "homeCrest": "logos/FC_Barcelona.png",
-      "awayTeam": "Real Sociedad de F\u00fatbol",
-      "awayCrest": "logos/Real_Sociedad_de_F\u00fatbol.png",
-      "utcDate": "2026-12-19T20:00:00Z",
-      "status": "TIMED"
     },
     {
       "id": 564795,
@@ -15804,30 +15780,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T11:30:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567388,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 15,
-      "homeTeam": "FC Alverca",
-      "homeCrest": "logos/FC_Alverca.png",
-      "awayTeam": "Gil Vicente FC",
-      "awayCrest": "logos/Gil_Vicente_FC.png",
-      "utcDate": "2026-12-19T18:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 567391,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 15,
-      "homeTeam": "FC Arouca",
-      "homeCrest": "logos/FC_Arouca.png",
-      "awayTeam": "Casa Pia AC",
-      "awayCrest": "logos/Casa_Pia_AC.png",
-      "utcDate": "2026-12-19T20:30:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567390,
