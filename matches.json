@@ -1,54 +1,6 @@
 {
-  "updated": "2026-12-19T13:27:22.824164+00:00",
+  "updated": "2026-12-19T17:46:10.913831+00:00",
   "matches": [
-    {
-      "id": 560692,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 16,
-      "homeTeam": "Leeds United FC",
-      "homeCrest": "logos/Leeds_United_FC.png",
-      "awayTeam": "Fulham FC",
-      "awayCrest": "logos/Fulham_FC.png",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560696,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 16,
-      "homeTeam": "Manchester City FC",
-      "homeCrest": "logos/Manchester_City_FC.png",
-      "awayTeam": "Hull City AFC",
-      "awayCrest": "logos/Hull_City_AFC.png",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560698,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 16,
-      "homeTeam": "AFC Bournemouth",
-      "homeCrest": "logos/AFC_Bournemouth.png",
-      "awayTeam": "Coventry City FC",
-      "awayCrest": "logos/Coventry_City_FC.png",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560700,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 16,
-      "homeTeam": "Liverpool FC",
-      "homeCrest": "logos/Liverpool_FC.png",
-      "awayTeam": "Tottenham Hotspur FC",
-      "awayCrest": "logos/Tottenham_Hotspur_FC.png",
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "TIMED"
-    },
     {
       "id": 560693,
       "compCode": "PL",
@@ -2750,66 +2702,6 @@
       "status": "TIMED"
     },
     {
-      "id": 565895,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 14,
-      "homeTeam": "SV 07 Elversberg",
-      "homeCrest": "logos/SV_07_Elversberg.png",
-      "awayTeam": "Hamburger SV",
-      "awayCrest": "logos/Hamburger_SV.png",
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 565896,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 14,
-      "homeTeam": "Bayer 04 Leverkusen",
-      "homeCrest": "logos/Bayer_04_Leverkusen.png",
-      "awayTeam": "Eintracht Frankfurt",
-      "awayCrest": "logos/Eintracht_Frankfurt.png",
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 565899,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 14,
-      "homeTeam": "1. FSV Mainz 05",
-      "homeCrest": "logos/1__FSV_Mainz_05.png",
-      "awayTeam": "1. FC K\u00f6ln",
-      "awayCrest": "logos/1__FC_K\u00f6ln.png",
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 565901,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 14,
-      "homeTeam": "FC Augsburg",
-      "homeCrest": "logos/FC_Augsburg.png",
-      "awayTeam": "SC Paderborn 07",
-      "awayCrest": "logos/SC_Paderborn_07.png",
-      "utcDate": "2026-12-19T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 565898,
-      "compCode": "BL1",
-      "compName": "Bundesliga",
-      "matchday": 14,
-      "homeTeam": "RB Leipzig",
-      "homeCrest": "logos/RB_Leipzig.png",
-      "awayTeam": "Borussia Dortmund",
-      "awayCrest": "logos/Borussia_Dortmund.png",
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 565897,
       "compCode": "BL1",
       "compName": "Bundesliga",
@@ -5003,30 +4895,6 @@
       "awayTeam": "SC Paderborn 07",
       "awayCrest": "logos/SC_Paderborn_07.png",
       "utcDate": "2027-05-22T13:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 558480,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 16,
-      "homeTeam": "US Sassuolo Calcio",
-      "homeCrest": "logos/US_Sassuolo_Calcio.png",
-      "awayTeam": "Parma Calcio 1913",
-      "awayCrest": "logos/Parma_Calcio_1913.png",
-      "utcDate": "2026-12-19T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 558479,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 16,
-      "homeTeam": "AC Milan",
-      "homeCrest": "logos/AC_Milan.png",
-      "awayTeam": "Como 1907",
-      "awayCrest": "logos/Como_1907.png",
-      "utcDate": "2026-12-19T17:00:00Z",
       "status": "TIMED"
     },
     {
@@ -7740,30 +7608,6 @@
       "awayCrest": "logos/Parma_Calcio_1913.png",
       "utcDate": "2027-05-30T00:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 564791,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 17,
-      "homeTeam": "Valencia CF",
-      "homeCrest": "logos/Valencia_CF.png",
-      "awayTeam": "RCD Espanyol de Barcelona",
-      "awayCrest": "logos/RCD_Espanyol_de_Barcelona.png",
-      "utcDate": "2026-12-19T15:15:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 564792,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 17,
-      "homeTeam": "CA Osasuna",
-      "homeCrest": "logos/CA_Osasuna.png",
-      "awayTeam": "Villarreal CF",
-      "awayCrest": "logos/Villarreal_CF.png",
-      "utcDate": "2026-12-19T17:30:00Z",
-      "status": "TIMED"
     },
     {
       "id": 564793,
@@ -12503,78 +12347,6 @@
       "awayTeam": "OGC Nice",
       "awayCrest": "logos/OGC_Nice.png",
       "utcDate": "2027-05-29T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562013,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 22,
-      "homeTeam": "Middlesbrough FC",
-      "homeCrest": "logos/Middlesbrough_FC.png",
-      "awayTeam": "Portsmouth FC",
-      "awayCrest": "logos/Portsmouth_FC.png",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562015,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 22,
-      "homeTeam": "Norwich City FC",
-      "homeCrest": "logos/Norwich_City_FC.png",
-      "awayTeam": "Wolverhampton Wanderers FC",
-      "awayCrest": "logos/Wolverhampton_Wanderers_FC.png",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562017,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 22,
-      "homeTeam": "Burnley FC",
-      "homeCrest": "logos/Burnley_FC.png",
-      "awayTeam": "Stoke City FC",
-      "awayCrest": "logos/Stoke_City_FC.png",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562018,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 22,
-      "homeTeam": "Derby County FC",
-      "homeCrest": "logos/Derby_County_FC.png",
-      "awayTeam": "Lincoln City FC",
-      "awayCrest": "logos/Lincoln_City_FC.png",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562019,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 22,
-      "homeTeam": "Wrexham AFC",
-      "homeCrest": "logos/Wrexham_AFC.png",
-      "awayTeam": "Queens Park Rangers FC",
-      "awayCrest": "logos/Queens_Park_Rangers_FC.png",
-      "utcDate": "2026-12-19T15:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562020,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 22,
-      "homeTeam": "Southampton FC",
-      "homeCrest": "logos/Southampton_FC.png",
-      "awayTeam": "Blackburn Rovers FC",
-      "awayCrest": "logos/Blackburn_Rovers_FC.png",
-      "utcDate": "2026-12-19T15:00:00Z",
       "status": "SCHEDULED"
     },
     {
