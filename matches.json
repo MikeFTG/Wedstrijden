@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:28:56.465896+00:00",
+  "updated": "2026-12-20T22:40:04.956166+00:00",
   "matches": [
     {
       "id": 560701,
@@ -4814,18 +4814,6 @@
       "status": "TIMED"
     },
     {
-      "id": 558483,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 16,
-      "homeTeam": "Atalanta BC",
-      "homeCrest": "logos/Atalanta_BC.png",
-      "awayTeam": "SSC Napoli",
-      "awayCrest": "logos/SSC_Napoli.png",
-      "utcDate": "2026-12-20T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 558473,
       "compCode": "SA",
       "compName": "Serie A",
@@ -7464,18 +7452,6 @@
       "awayCrest": "logos/Parma_Calcio_1913.png",
       "utcDate": "2027-05-30T00:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 564796,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 17,
-      "homeTeam": "RC Deportivo La Coru\u00f1a",
-      "homeCrest": "logos/RC_Deportivo_La_Coru\u00f1a.png",
-      "awayTeam": "Real Madrid CF",
-      "awayCrest": "logos/Real_Madrid_CF.png",
-      "utcDate": "2026-12-20T20:00:00Z",
-      "status": "TIMED"
     },
     {
       "id": 564788,
@@ -15600,18 +15576,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T11:30:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567389,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 15,
-      "homeTeam": "CD Santa Clara",
-      "homeCrest": "logos/CD_Santa_Clara.png",
-      "awayTeam": "Vit\u00f3ria SC",
-      "awayCrest": "logos/Vit\u00f3ria_SC.png",
-      "utcDate": "2026-12-20T20:30:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567383,
