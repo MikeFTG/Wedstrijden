@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:10:40.004505+00:00",
+  "updated": "2026-12-22T20:55:48.434091+00:00",
   "matches": [
     {
       "id": 560702,
@@ -15552,30 +15552,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T11:30:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567384,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 15,
-      "homeTeam": "Sporting Clube de Braga",
-      "homeCrest": "logos/Sporting_Clube_de_Braga.png",
-      "awayTeam": "Acad\u00e9mico de Viseu FC",
-      "awayCrest": "logos/Acad\u00e9mico_de_Viseu_FC.png",
-      "utcDate": "2026-12-22T18:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 567385,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 15,
-      "homeTeam": "Sporting Clube de Portugal",
-      "homeCrest": "logos/Sporting_Clube_de_Portugal.png",
-      "awayTeam": "GD Estoril Praia",
-      "awayCrest": "logos/GD_Estoril_Praia.png",
-      "utcDate": "2026-12-22T20:45:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567395,
