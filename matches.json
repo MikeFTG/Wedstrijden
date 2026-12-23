@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:52:30.684676+00:00",
+  "updated": "2026-12-23T14:33:27.522855+00:00",
   "matches": [
     {
       "id": 560702,
@@ -842,15 +842,27 @@
       "status": "TIMED"
     },
     {
-      "id": 560772,
+      "id": 560779,
       "compCode": "PL",
       "compName": "Premier League",
       "matchday": 24,
-      "homeTeam": "Arsenal FC",
-      "homeCrest": "logos/Arsenal_FC.png",
-      "awayTeam": "Liverpool FC",
-      "awayCrest": "logos/Liverpool_FC.png",
-      "utcDate": "2027-02-06T15:00:00Z",
+      "homeTeam": "Leeds United FC",
+      "homeCrest": "logos/Leeds_United_FC.png",
+      "awayTeam": "AFC Bournemouth",
+      "awayCrest": "logos/AFC_Bournemouth.png",
+      "utcDate": "2027-02-05T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560776,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 24,
+      "homeTeam": "Ipswich Town FC",
+      "homeCrest": "logos/Ipswich_Town_FC.png",
+      "awayTeam": "Tottenham Hotspur FC",
+      "awayCrest": "logos/Tottenham_Hotspur_FC.png",
+      "utcDate": "2027-02-06T12:30:00Z",
       "status": "TIMED"
     },
     {
@@ -890,66 +902,6 @@
       "status": "TIMED"
     },
     {
-      "id": 560776,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 24,
-      "homeTeam": "Ipswich Town FC",
-      "homeCrest": "logos/Ipswich_Town_FC.png",
-      "awayTeam": "Tottenham Hotspur FC",
-      "awayCrest": "logos/Tottenham_Hotspur_FC.png",
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560777,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 24,
-      "homeTeam": "Everton FC",
-      "homeCrest": "logos/Everton_FC.png",
-      "awayTeam": "Newcastle United FC",
-      "awayCrest": "logos/Newcastle_United_FC.png",
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560778,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 24,
-      "homeTeam": "Fulham FC",
-      "homeCrest": "logos/Fulham_FC.png",
-      "awayTeam": "Manchester City FC",
-      "awayCrest": "logos/Manchester_City_FC.png",
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560779,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 24,
-      "homeTeam": "Leeds United FC",
-      "homeCrest": "logos/Leeds_United_FC.png",
-      "awayTeam": "AFC Bournemouth",
-      "awayCrest": "logos/AFC_Bournemouth.png",
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560780,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 24,
-      "homeTeam": "Manchester United FC",
-      "homeCrest": "logos/Manchester_United_FC.png",
-      "awayTeam": "Chelsea FC",
-      "awayCrest": "logos/Chelsea_FC.png",
-      "utcDate": "2027-02-06T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 560781,
       "compCode": "PL",
       "compName": "Premier League",
@@ -962,27 +914,51 @@
       "status": "TIMED"
     },
     {
-      "id": 560782,
+      "id": 560780,
       "compCode": "PL",
       "compName": "Premier League",
-      "matchday": 25,
-      "homeTeam": "Everton FC",
-      "homeCrest": "logos/Everton_FC.png",
-      "awayTeam": "Leeds United FC",
-      "awayCrest": "logos/Leeds_United_FC.png",
-      "utcDate": "2027-02-10T20:00:00Z",
+      "matchday": 24,
+      "homeTeam": "Manchester United FC",
+      "homeCrest": "logos/Manchester_United_FC.png",
+      "awayTeam": "Chelsea FC",
+      "awayCrest": "logos/Chelsea_FC.png",
+      "utcDate": "2027-02-06T17:30:00Z",
       "status": "TIMED"
     },
     {
-      "id": 560783,
+      "id": 560777,
       "compCode": "PL",
       "compName": "Premier League",
-      "matchday": 25,
-      "homeTeam": "Coventry City FC",
-      "homeCrest": "logos/Coventry_City_FC.png",
+      "matchday": 24,
+      "homeTeam": "Everton FC",
+      "homeCrest": "logos/Everton_FC.png",
+      "awayTeam": "Newcastle United FC",
+      "awayCrest": "logos/Newcastle_United_FC.png",
+      "utcDate": "2027-02-07T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560778,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 24,
+      "homeTeam": "Fulham FC",
+      "homeCrest": "logos/Fulham_FC.png",
+      "awayTeam": "Manchester City FC",
+      "awayCrest": "logos/Manchester_City_FC.png",
+      "utcDate": "2027-02-07T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560772,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 24,
+      "homeTeam": "Arsenal FC",
+      "homeCrest": "logos/Arsenal_FC.png",
       "awayTeam": "Liverpool FC",
       "awayCrest": "logos/Liverpool_FC.png",
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-07T16:30:00Z",
       "status": "TIMED"
     },
     {
@@ -994,7 +970,7 @@
       "homeCrest": "logos/Hull_City_AFC.png",
       "awayTeam": "Sunderland AFC",
       "awayCrest": "logos/Sunderland_AFC.png",
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
       "status": "TIMED"
     },
     {
@@ -1006,7 +982,7 @@
       "homeCrest": "logos/Aston_Villa_FC.png",
       "awayTeam": "AFC Bournemouth",
       "awayCrest": "logos/AFC_Bournemouth.png",
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
       "status": "TIMED"
     },
     {
@@ -1018,43 +994,7 @@
       "homeCrest": "logos/Crystal_Palace_FC.png",
       "awayTeam": "Brentford FC",
       "awayCrest": "logos/Brentford_FC.png",
-      "utcDate": "2027-02-10T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560787,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 25,
-      "homeTeam": "Newcastle United FC",
-      "homeCrest": "logos/Newcastle_United_FC.png",
-      "awayTeam": "Chelsea FC",
-      "awayCrest": "logos/Chelsea_FC.png",
-      "utcDate": "2027-02-10T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560788,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 25,
-      "homeTeam": "Fulham FC",
-      "homeCrest": "logos/Fulham_FC.png",
-      "awayTeam": "Nottingham Forest FC",
-      "awayCrest": "logos/Nottingham_Forest_FC.png",
-      "utcDate": "2027-02-10T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560789,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 25,
-      "homeTeam": "Tottenham Hotspur FC",
-      "homeCrest": "logos/Tottenham_Hotspur_FC.png",
-      "awayTeam": "Manchester City FC",
-      "awayCrest": "logos/Manchester_City_FC.png",
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T19:30:00Z",
       "status": "TIMED"
     },
     {
@@ -1066,7 +1006,67 @@
       "homeCrest": "logos/Manchester_United_FC.png",
       "awayTeam": "Brighton & Hove Albion FC",
       "awayCrest": "logos/Brighton___Hove_Albion_FC.png",
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-09T20:15:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560782,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 25,
+      "homeTeam": "Everton FC",
+      "homeCrest": "logos/Everton_FC.png",
+      "awayTeam": "Leeds United FC",
+      "awayCrest": "logos/Leeds_United_FC.png",
+      "utcDate": "2027-02-10T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560783,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 25,
+      "homeTeam": "Coventry City FC",
+      "homeCrest": "logos/Coventry_City_FC.png",
+      "awayTeam": "Liverpool FC",
+      "awayCrest": "logos/Liverpool_FC.png",
+      "utcDate": "2027-02-10T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560787,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 25,
+      "homeTeam": "Newcastle United FC",
+      "homeCrest": "logos/Newcastle_United_FC.png",
+      "awayTeam": "Chelsea FC",
+      "awayCrest": "logos/Chelsea_FC.png",
+      "utcDate": "2027-02-10T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560788,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 25,
+      "homeTeam": "Fulham FC",
+      "homeCrest": "logos/Fulham_FC.png",
+      "awayTeam": "Nottingham Forest FC",
+      "awayCrest": "logos/Nottingham_Forest_FC.png",
+      "utcDate": "2027-02-10T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560789,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 25,
+      "homeTeam": "Tottenham Hotspur FC",
+      "homeCrest": "logos/Tottenham_Hotspur_FC.png",
+      "awayTeam": "Manchester City FC",
+      "awayCrest": "logos/Manchester_City_FC.png",
+      "utcDate": "2027-02-10T20:15:00Z",
       "status": "TIMED"
     },
     {
@@ -1078,19 +1078,19 @@
       "homeCrest": "logos/Ipswich_Town_FC.png",
       "awayTeam": "Arsenal FC",
       "awayCrest": "logos/Arsenal_FC.png",
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-11T20:00:00Z",
       "status": "TIMED"
     },
     {
-      "id": 560792,
+      "id": 560797,
       "compCode": "PL",
       "compName": "Premier League",
       "matchday": 26,
-      "homeTeam": "Manchester City FC",
-      "homeCrest": "logos/Manchester_City_FC.png",
-      "awayTeam": "Newcastle United FC",
-      "awayCrest": "logos/Newcastle_United_FC.png",
-      "utcDate": "2027-02-20T15:00:00Z",
+      "homeTeam": "Arsenal FC",
+      "homeCrest": "logos/Arsenal_FC.png",
+      "awayTeam": "Fulham FC",
+      "awayCrest": "logos/Fulham_FC.png",
+      "utcDate": "2027-02-20T12:30:00Z",
       "status": "TIMED"
     },
     {
@@ -1130,54 +1130,6 @@
       "status": "TIMED"
     },
     {
-      "id": 560796,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 26,
-      "homeTeam": "Liverpool FC",
-      "homeCrest": "logos/Liverpool_FC.png",
-      "awayTeam": "Hull City AFC",
-      "awayCrest": "logos/Hull_City_AFC.png",
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560797,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 26,
-      "homeTeam": "Arsenal FC",
-      "homeCrest": "logos/Arsenal_FC.png",
-      "awayTeam": "Fulham FC",
-      "awayCrest": "logos/Fulham_FC.png",
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560798,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 26,
-      "homeTeam": "Nottingham Forest FC",
-      "homeCrest": "logos/Nottingham_Forest_FC.png",
-      "awayTeam": "Manchester United FC",
-      "awayCrest": "logos/Manchester_United_FC.png",
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560799,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 26,
-      "homeTeam": "Brighton & Hove Albion FC",
-      "homeCrest": "logos/Brighton___Hove_Albion_FC.png",
-      "awayTeam": "Tottenham Hotspur FC",
-      "awayCrest": "logos/Tottenham_Hotspur_FC.png",
-      "utcDate": "2027-02-20T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 560800,
       "compCode": "PL",
       "compName": "Premier League",
@@ -1202,6 +1154,78 @@
       "status": "TIMED"
     },
     {
+      "id": 560792,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 26,
+      "homeTeam": "Manchester City FC",
+      "homeCrest": "logos/Manchester_City_FC.png",
+      "awayTeam": "Newcastle United FC",
+      "awayCrest": "logos/Newcastle_United_FC.png",
+      "utcDate": "2027-02-20T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560796,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 26,
+      "homeTeam": "Liverpool FC",
+      "homeCrest": "logos/Liverpool_FC.png",
+      "awayTeam": "Hull City AFC",
+      "awayCrest": "logos/Hull_City_AFC.png",
+      "utcDate": "2027-02-21T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560798,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 26,
+      "homeTeam": "Nottingham Forest FC",
+      "homeCrest": "logos/Nottingham_Forest_FC.png",
+      "awayTeam": "Manchester United FC",
+      "awayCrest": "logos/Manchester_United_FC.png",
+      "utcDate": "2027-02-21T16:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560799,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 26,
+      "homeTeam": "Brighton & Hove Albion FC",
+      "homeCrest": "logos/Brighton___Hove_Albion_FC.png",
+      "awayTeam": "Tottenham Hotspur FC",
+      "awayCrest": "logos/Tottenham_Hotspur_FC.png",
+      "utcDate": "2027-02-22T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560807,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 27,
+      "homeTeam": "Fulham FC",
+      "homeCrest": "logos/Fulham_FC.png",
+      "awayTeam": "Leeds United FC",
+      "awayCrest": "logos/Leeds_United_FC.png",
+      "utcDate": "2027-02-26T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560811,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 27,
+      "homeTeam": "Hull City AFC",
+      "homeCrest": "logos/Hull_City_AFC.png",
+      "awayTeam": "Manchester City FC",
+      "awayCrest": "logos/Manchester_City_FC.png",
+      "utcDate": "2027-02-27T12:30:00Z",
+      "status": "TIMED"
+    },
+    {
       "id": 560802,
       "compCode": "PL",
       "compName": "Premier League",
@@ -1210,18 +1234,6 @@
       "homeCrest": "logos/Crystal_Palace_FC.png",
       "awayTeam": "Sunderland AFC",
       "awayCrest": "logos/Sunderland_AFC.png",
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560803,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 27,
-      "homeTeam": "Manchester United FC",
-      "homeCrest": "logos/Manchester_United_FC.png",
-      "awayTeam": "Arsenal FC",
-      "awayCrest": "logos/Arsenal_FC.png",
       "utcDate": "2027-02-27T15:00:00Z",
       "status": "TIMED"
     },
@@ -1262,42 +1274,6 @@
       "status": "TIMED"
     },
     {
-      "id": 560807,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 27,
-      "homeTeam": "Fulham FC",
-      "homeCrest": "logos/Fulham_FC.png",
-      "awayTeam": "Leeds United FC",
-      "awayCrest": "logos/Leeds_United_FC.png",
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560808,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 27,
-      "homeTeam": "Aston Villa FC",
-      "homeCrest": "logos/Aston_Villa_FC.png",
-      "awayTeam": "Chelsea FC",
-      "awayCrest": "logos/Chelsea_FC.png",
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560809,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 27,
-      "homeTeam": "Tottenham Hotspur FC",
-      "homeCrest": "logos/Tottenham_Hotspur_FC.png",
-      "awayTeam": "Liverpool FC",
-      "awayCrest": "logos/Liverpool_FC.png",
-      "utcDate": "2027-02-27T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 560810,
       "compCode": "PL",
       "compName": "Premier League",
@@ -1310,15 +1286,39 @@
       "status": "TIMED"
     },
     {
-      "id": 560811,
+      "id": 560809,
       "compCode": "PL",
       "compName": "Premier League",
       "matchday": 27,
-      "homeTeam": "Hull City AFC",
-      "homeCrest": "logos/Hull_City_AFC.png",
-      "awayTeam": "Manchester City FC",
-      "awayCrest": "logos/Manchester_City_FC.png",
-      "utcDate": "2027-02-27T15:00:00Z",
+      "homeTeam": "Tottenham Hotspur FC",
+      "homeCrest": "logos/Tottenham_Hotspur_FC.png",
+      "awayTeam": "Liverpool FC",
+      "awayCrest": "logos/Liverpool_FC.png",
+      "utcDate": "2027-02-27T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560808,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 27,
+      "homeTeam": "Aston Villa FC",
+      "homeCrest": "logos/Aston_Villa_FC.png",
+      "awayTeam": "Chelsea FC",
+      "awayCrest": "logos/Chelsea_FC.png",
+      "utcDate": "2027-02-28T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 560803,
+      "compCode": "PL",
+      "compName": "Premier League",
+      "matchday": 27,
+      "homeTeam": "Manchester United FC",
+      "homeCrest": "logos/Manchester_United_FC.png",
+      "awayTeam": "Arsenal FC",
+      "awayCrest": "logos/Arsenal_FC.png",
+      "utcDate": "2027-02-28T16:30:00Z",
       "status": "TIMED"
     },
     {
@@ -5306,14 +5306,14 @@
       "status": "TIMED"
     },
     {
-      "id": 558436,
+      "id": 558432,
       "compCode": "SA",
       "compName": "Serie A",
       "matchday": 21,
-      "homeTeam": "Genoa CFC",
-      "homeCrest": "logos/Genoa_CFC.png",
-      "awayTeam": "Parma Calcio 1913",
-      "awayCrest": "logos/Parma_Calcio_1913.png",
+      "homeTeam": "ACF Fiorentina",
+      "homeCrest": "logos/ACF_Fiorentina.png",
+      "awayTeam": "US Sassuolo Calcio",
+      "awayCrest": "logos/US_Sassuolo_Calcio.png",
       "utcDate": "2027-01-23T14:00:00Z",
       "status": "TIMED"
     },
@@ -5342,14 +5342,14 @@
       "status": "TIMED"
     },
     {
-      "id": 558432,
+      "id": 558436,
       "compCode": "SA",
       "compName": "Serie A",
       "matchday": 21,
-      "homeTeam": "ACF Fiorentina",
-      "homeCrest": "logos/ACF_Fiorentina.png",
-      "awayTeam": "US Sassuolo Calcio",
-      "awayCrest": "logos/US_Sassuolo_Calcio.png",
+      "homeTeam": "Genoa CFC",
+      "homeCrest": "logos/Genoa_CFC.png",
+      "awayTeam": "Parma Calcio 1913",
+      "awayCrest": "logos/Parma_Calcio_1913.png",
       "utcDate": "2027-01-24T11:30:00Z",
       "status": "TIMED"
     },
