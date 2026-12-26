@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-26T16:55:29.913476+00:00",
+  "updated": "2026-12-26T20:35:51.601583+00:00",
   "matches": [
-    {
-      "id": 560710,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 17,
-      "homeTeam": "Hull City AFC",
-      "homeCrest": "logos/Hull_City_AFC.png",
-      "awayTeam": "Liverpool FC",
-      "awayCrest": "logos/Liverpool_FC.png",
-      "utcDate": "2026-12-26T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560707,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 17,
-      "homeTeam": "Newcastle United FC",
-      "homeCrest": "logos/Newcastle_United_FC.png",
-      "awayTeam": "Manchester City FC",
-      "awayCrest": "logos/Manchester_City_FC.png",
-      "utcDate": "2026-12-26T20:00:00Z",
-      "status": "TIMED"
-    },
     {
       "id": 560706,
       "compCode": "PL",
