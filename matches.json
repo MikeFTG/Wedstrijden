@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-27T18:39:38.508926+00:00",
+  "updated": "2026-12-27T22:44:11.186106+00:00",
   "matches": [
-    {
-      "id": 560704,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 17,
-      "homeTeam": "Crystal Palace FC",
-      "homeCrest": "logos/Crystal_Palace_FC.png",
-      "awayTeam": "Arsenal FC",
-      "awayCrest": "logos/Arsenal_FC.png",
-      "utcDate": "2026-12-27T19:00:00Z",
-      "status": "TIMED"
-    },
     {
       "id": 560716,
       "compCode": "PL",
