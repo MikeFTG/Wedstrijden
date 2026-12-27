@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-27T13:46:11.556281+00:00",
+  "updated": "2026-12-27T18:39:38.508926+00:00",
   "matches": [
-    {
-      "id": 560706,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 17,
-      "homeTeam": "Coventry City FC",
-      "homeCrest": "logos/Coventry_City_FC.png",
-      "awayTeam": "Chelsea FC",
-      "awayCrest": "logos/Chelsea_FC.png",
-      "utcDate": "2026-12-27T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560703,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 17,
-      "homeTeam": "Manchester United FC",
-      "homeCrest": "logos/Manchester_United_FC.png",
-      "awayTeam": "Nottingham Forest FC",
-      "awayCrest": "logos/Nottingham_Forest_FC.png",
-      "utcDate": "2026-12-27T16:30:00Z",
-      "status": "TIMED"
-    },
     {
       "id": 560704,
       "compCode": "PL",
@@ -15324,18 +15300,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T11:30:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567395,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 16,
-      "homeTeam": "CD Santa Clara",
-      "homeCrest": "logos/CD_Santa_Clara.png",
-      "awayTeam": "CF Estrela da Amadora",
-      "awayCrest": "logos/CF_Estrela_da_Amadora.png",
-      "utcDate": "2026-12-27T15:30:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567399,
