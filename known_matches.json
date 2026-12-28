@@ -11068,36 +11068,36 @@
     "datum": "2026-12-30T20:15:00Z"
   },
   "567401": {
-    "status": "SCHEDULED",
-    "datum": "2027-01-10T00:00:00Z"
+    "status": "TIMED",
+    "datum": "2027-01-10T20:30:00Z"
   },
   "567402": {
-    "status": "SCHEDULED",
-    "datum": "2027-01-11T00:00:00Z"
+    "status": "TIMED",
+    "datum": "2027-01-11T20:15:00Z"
   },
   "567403": {
-    "status": "SCHEDULED",
-    "datum": "2027-01-11T00:00:00Z"
+    "status": "TIMED",
+    "datum": "2027-01-11T18:45:00Z"
   },
   "567404": {
     "status": "TIMED",
     "datum": "2027-01-10T15:30:00Z"
   },
   "567405": {
-    "status": "SCHEDULED",
-    "datum": "2027-01-10T00:00:00Z"
+    "status": "TIMED",
+    "datum": "2027-01-10T18:00:00Z"
   },
   "567406": {
-    "status": "SCHEDULED",
-    "datum": "2027-01-10T00:00:00Z"
+    "status": "TIMED",
+    "datum": "2027-01-10T18:00:00Z"
   },
   "567407": {
     "status": "TIMED",
     "datum": "2027-01-10T15:30:00Z"
   },
   "567408": {
-    "status": "SCHEDULED",
-    "datum": "2027-01-10T00:00:00Z"
+    "status": "TIMED",
+    "datum": "2027-01-10T18:00:00Z"
   },
   "567409": {
     "status": "TIMED",
@@ -11112,8 +11112,8 @@
     "datum": "2027-01-16T20:30:00Z"
   },
   "567412": {
-    "status": "SCHEDULED",
-    "datum": "2027-01-16T00:00:00Z"
+    "status": "TIMED",
+    "datum": "2027-01-16T18:00:00Z"
   },
   "567413": {
     "status": "TIMED",
