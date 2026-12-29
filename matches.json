@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:53:50.758264+00:00",
+  "updated": "2026-12-29T19:28:50.340737+00:00",
   "matches": [
     {
       "id": 560716,
@@ -7562,28 +7562,16 @@
       "status": "TIMED"
     },
     {
-      "id": 564818,
+      "id": 564822,
       "compCode": "PD",
       "compName": "La Liga",
       "matchday": 20,
-      "homeTeam": "M\u00e1laga CF",
-      "homeCrest": "logos/M\u00e1laga_CF.png",
-      "awayTeam": "Real Madrid CF",
-      "awayCrest": "logos/Real_Madrid_CF.png",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564819,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 20,
-      "homeTeam": "FC Barcelona",
-      "homeCrest": "logos/FC_Barcelona.png",
-      "awayTeam": "Elche CF",
-      "awayCrest": "logos/Elche_CF.png",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED"
+      "homeTeam": "Levante UD",
+      "homeCrest": "logos/Levante_UD.png",
+      "awayTeam": "RCD Espanyol de Barcelona",
+      "awayCrest": "logos/RCD_Espanyol_de_Barcelona.png",
+      "utcDate": "2027-01-15T20:00:00Z",
+      "status": "TIMED"
     },
     {
       "id": 564820,
@@ -7594,80 +7582,8 @@
       "homeCrest": "logos/Villarreal_CF.png",
       "awayTeam": "Deportivo Alav\u00e9s",
       "awayCrest": "logos/Deportivo_Alav\u00e9s.png",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564821,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 20,
-      "homeTeam": "Real Racing Club de Santander",
-      "homeCrest": "logos/Real_Racing_Club_de_Santander.png",
-      "awayTeam": "CA Osasuna",
-      "awayCrest": "logos/CA_Osasuna.png",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564822,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 20,
-      "homeTeam": "Levante UD",
-      "homeCrest": "logos/Levante_UD.png",
-      "awayTeam": "RCD Espanyol de Barcelona",
-      "awayCrest": "logos/RCD_Espanyol_de_Barcelona.png",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564823,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 20,
-      "homeTeam": "RC Celta de Vigo",
-      "homeCrest": "logos/RC_Celta_de_Vigo.png",
-      "awayTeam": "Valencia CF",
-      "awayCrest": "logos/Valencia_CF.png",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564824,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 20,
-      "homeTeam": "Getafe CF",
-      "homeCrest": "logos/Getafe_CF.png",
-      "awayTeam": "Athletic Club",
-      "awayCrest": "logos/Athletic_Club.png",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564825,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 20,
-      "homeTeam": "Rayo Vallecano de Madrid",
-      "homeCrest": "logos/Rayo_Vallecano_de_Madrid.png",
-      "awayTeam": "Sevilla FC",
-      "awayCrest": "logos/Sevilla_FC.png",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 564826,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 20,
-      "homeTeam": "Real Betis Balompi\u00e9",
-      "homeCrest": "logos/Real_Betis_Balompi\u00e9.png",
-      "awayTeam": "RC Deportivo La Coru\u00f1a",
-      "awayCrest": "logos/RC_Deportivo_La_Coru\u00f1a.png",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-16T13:00:00Z",
+      "status": "TIMED"
     },
     {
       "id": 564827,
@@ -7678,8 +7594,92 @@
       "homeCrest": "logos/Club_Atl\u00e9tico_de_Madrid.png",
       "awayTeam": "Real Sociedad de F\u00fatbol",
       "awayCrest": "logos/Real_Sociedad_de_F\u00fatbol.png",
-      "utcDate": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-16T15:15:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564826,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 20,
+      "homeTeam": "Real Betis Balompi\u00e9",
+      "homeCrest": "logos/Real_Betis_Balompi\u00e9.png",
+      "awayTeam": "RC Deportivo La Coru\u00f1a",
+      "awayCrest": "logos/RC_Deportivo_La_Coru\u00f1a.png",
+      "utcDate": "2027-01-16T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564818,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 20,
+      "homeTeam": "M\u00e1laga CF",
+      "homeCrest": "logos/M\u00e1laga_CF.png",
+      "awayTeam": "Real Madrid CF",
+      "awayCrest": "logos/Real_Madrid_CF.png",
+      "utcDate": "2027-01-16T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564824,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 20,
+      "homeTeam": "Getafe CF",
+      "homeCrest": "logos/Getafe_CF.png",
+      "awayTeam": "Athletic Club",
+      "awayCrest": "logos/Athletic_Club.png",
+      "utcDate": "2027-01-17T13:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564819,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 20,
+      "homeTeam": "FC Barcelona",
+      "homeCrest": "logos/FC_Barcelona.png",
+      "awayTeam": "Elche CF",
+      "awayCrest": "logos/Elche_CF.png",
+      "utcDate": "2027-01-17T15:15:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564825,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 20,
+      "homeTeam": "Rayo Vallecano de Madrid",
+      "homeCrest": "logos/Rayo_Vallecano_de_Madrid.png",
+      "awayTeam": "Sevilla FC",
+      "awayCrest": "logos/Sevilla_FC.png",
+      "utcDate": "2027-01-17T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564823,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 20,
+      "homeTeam": "RC Celta de Vigo",
+      "homeCrest": "logos/RC_Celta_de_Vigo.png",
+      "awayTeam": "Valencia CF",
+      "awayCrest": "logos/Valencia_CF.png",
+      "utcDate": "2027-01-17T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 564821,
+      "compCode": "PD",
+      "compName": "La Liga",
+      "matchday": 20,
+      "homeTeam": "Real Racing Club de Santander",
+      "homeCrest": "logos/Real_Racing_Club_de_Santander.png",
+      "awayTeam": "CA Osasuna",
+      "awayCrest": "logos/CA_Osasuna.png",
+      "utcDate": "2027-01-18T20:00:00Z",
+      "status": "TIMED"
     },
     {
       "id": 564828,
@@ -11978,18 +11978,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 562044,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Wrexham AFC",
-      "homeCrest": "logos/Wrexham_AFC.png",
-      "awayTeam": "Blackburn Rovers FC",
-      "awayCrest": "logos/Blackburn_Rovers_FC.png",
-      "utcDate": "2026-12-29T18:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
       "id": 562037,
       "compCode": "ELC",
       "compName": "Championship",
@@ -15288,18 +15276,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T11:30:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567393,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 16,
-      "homeTeam": "Casa Pia AC",
-      "homeCrest": "logos/Casa_Pia_AC.png",
-      "awayTeam": "FC Famalic\u00e3o",
-      "awayCrest": "logos/FC_Famalic\u00e3o.png",
-      "utcDate": "2026-12-29T18:45:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567397,
