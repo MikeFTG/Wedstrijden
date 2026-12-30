@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-29T19:28:50.340737+00:00",
+  "updated": "2026-12-30T00:54:52.258628+00:00",
   "matches": [
-    {
-      "id": 560716,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 18,
-      "homeTeam": "Hull City AFC",
-      "homeCrest": "logos/Hull_City_AFC.png",
-      "awayTeam": "Leeds United FC",
-      "awayCrest": "logos/Leeds_United_FC.png",
-      "utcDate": "2026-12-29T19:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560719,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 18,
-      "homeTeam": "Tottenham Hotspur FC",
-      "homeCrest": "logos/Tottenham_Hotspur_FC.png",
-      "awayTeam": "Brighton & Hove Albion FC",
-      "awayCrest": "logos/Brighton___Hove_Albion_FC.png",
-      "utcDate": "2026-12-29T19:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560720,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 18,
-      "homeTeam": "Everton FC",
-      "homeCrest": "logos/Everton_FC.png",
-      "awayTeam": "Manchester City FC",
-      "awayCrest": "logos/Manchester_City_FC.png",
-      "utcDate": "2026-12-29T20:15:00Z",
-      "status": "TIMED"
-    },
     {
       "id": 560712,
       "compCode": "PL",
@@ -11978,138 +11942,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 562037,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "West Bromwich Albion FC",
-      "homeCrest": "logos/West_Bromwich_Albion_FC.png",
-      "awayTeam": "Preston North End FC",
-      "awayCrest": "logos/Preston_North_End_FC.png",
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562038,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Derby County FC",
-      "homeCrest": "logos/Derby_County_FC.png",
-      "awayTeam": "Sheffield United FC",
-      "awayCrest": "logos/Sheffield_United_FC.png",
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562039,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Swansea City AFC",
-      "homeCrest": "logos/Swansea_City_AFC.png",
-      "awayTeam": "Queens Park Rangers FC",
-      "awayCrest": "logos/Queens_Park_Rangers_FC.png",
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562040,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Watford FC",
-      "homeCrest": "logos/Watford_FC.png",
-      "awayTeam": "Wolverhampton Wanderers FC",
-      "awayCrest": "logos/Wolverhampton_Wanderers_FC.png",
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562042,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Norwich City FC",
-      "homeCrest": "logos/Norwich_City_FC.png",
-      "awayTeam": "Charlton Athletic FC",
-      "awayCrest": "logos/Charlton_Athletic_FC.png",
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562043,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Burnley FC",
-      "homeCrest": "logos/Burnley_FC.png",
-      "awayTeam": "Lincoln City FC",
-      "awayCrest": "logos/Lincoln_City_FC.png",
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562046,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Middlesbrough FC",
-      "homeCrest": "logos/Middlesbrough_FC.png",
-      "awayTeam": "Bolton Wanderers FC",
-      "awayCrest": "logos/Bolton_Wanderers_FC.png",
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562047,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Bristol City FC",
-      "homeCrest": "logos/Bristol_City_FC.png",
-      "awayTeam": "Stoke City FC",
-      "awayCrest": "logos/Stoke_City_FC.png",
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562048,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Millwall FC",
-      "homeCrest": "logos/Millwall_FC.png",
-      "awayTeam": "Portsmouth FC",
-      "awayCrest": "logos/Portsmouth_FC.png",
-      "utcDate": "2026-12-29T19:45:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562045,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Birmingham City FC",
-      "homeCrest": "logos/Birmingham_City_FC.png",
-      "awayTeam": "Cardiff City FC",
-      "awayCrest": "logos/Cardiff_City_FC.png",
-      "utcDate": "2026-12-29T20:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 562041,
-      "compCode": "ELC",
-      "compName": "Championship",
-      "matchday": 24,
-      "homeTeam": "Southampton FC",
-      "homeCrest": "logos/Southampton_FC.png",
-      "awayTeam": "West Ham United FC",
-      "awayCrest": "logos/West_Ham_United_FC.png",
-      "utcDate": "2026-12-29T20:15:00Z",
-      "status": "SCHEDULED"
-    },
-    {
       "id": 562059,
       "compCode": "ELC",
       "compName": "Championship",
@@ -15276,18 +15108,6 @@
       "awayCrest": "logos/Middlesbrough_FC.png",
       "utcDate": "2027-05-01T11:30:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 567397,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 16,
-      "homeTeam": "Sport Lisboa e Benfica",
-      "homeCrest": "logos/Sport_Lisboa_e_Benfica.png",
-      "awayTeam": "Sporting Clube de Portugal",
-      "awayCrest": "logos/Sporting_Clube_de_Portugal.png",
-      "utcDate": "2026-12-29T20:45:00Z",
-      "status": "TIMED"
     },
     {
       "id": 567400,
