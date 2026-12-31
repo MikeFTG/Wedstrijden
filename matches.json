@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:38:43.110114+00:00",
+  "updated": "2026-12-31T22:59:56.372763+00:00",
   "matches": [
     {
       "id": 560724,
@@ -15278,40 +15278,28 @@
       "status": "TIMED"
     },
     {
-      "id": 567419,
+      "id": 567424,
       "compCode": "PPL",
       "compName": "Primeira Liga",
       "matchday": 19,
-      "homeTeam": "CF Estrela da Amadora",
-      "homeCrest": "logos/CF_Estrela_da_Amadora.png",
-      "awayTeam": "FC Alverca",
-      "awayCrest": "logos/FC_Alverca.png",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED"
+      "homeTeam": "CD Santa Clara",
+      "homeCrest": "logos/CD_Santa_Clara.png",
+      "awayTeam": "Acad\u00e9mico de Viseu FC",
+      "awayCrest": "logos/Acad\u00e9mico_de_Viseu_FC.png",
+      "utcDate": "2027-01-23T15:30:00Z",
+      "status": "TIMED"
     },
     {
-      "id": 567420,
+      "id": 567426,
       "compCode": "PPL",
       "compName": "Primeira Liga",
       "matchday": 19,
-      "homeTeam": "Moreirense FC",
-      "homeCrest": "logos/Moreirense_FC.png",
-      "awayTeam": "FC Arouca",
-      "awayCrest": "logos/FC_Arouca.png",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 567421,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 19,
-      "homeTeam": "GD Estoril Praia",
-      "homeCrest": "logos/GD_Estoril_Praia.png",
-      "awayTeam": "CD Nacional",
-      "awayCrest": "logos/CD_Nacional.png",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED"
+      "homeTeam": "Gil Vicente FC",
+      "homeCrest": "logos/Gil_Vicente_FC.png",
+      "awayTeam": "Sporting Clube de Braga",
+      "awayCrest": "logos/Sporting_Clube_de_Braga.png",
+      "utcDate": "2027-01-23T18:00:00Z",
+      "status": "TIMED"
     },
     {
       "id": 567422,
@@ -15322,8 +15310,8 @@
       "homeCrest": "logos/FC_Porto.png",
       "awayTeam": "Rio Ave FC",
       "awayCrest": "logos/Rio_Ave_FC.png",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-23T20:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 567423,
@@ -15338,16 +15326,28 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 567424,
+      "id": 567420,
       "compCode": "PPL",
       "compName": "Primeira Liga",
       "matchday": 19,
-      "homeTeam": "CD Santa Clara",
-      "homeCrest": "logos/CD_Santa_Clara.png",
-      "awayTeam": "Acad\u00e9mico de Viseu FC",
-      "awayCrest": "logos/Acad\u00e9mico_de_Viseu_FC.png",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED"
+      "homeTeam": "Moreirense FC",
+      "homeCrest": "logos/Moreirense_FC.png",
+      "awayTeam": "FC Arouca",
+      "awayCrest": "logos/FC_Arouca.png",
+      "utcDate": "2027-01-24T15:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 567421,
+      "compCode": "PPL",
+      "compName": "Primeira Liga",
+      "matchday": 19,
+      "homeTeam": "GD Estoril Praia",
+      "homeCrest": "logos/GD_Estoril_Praia.png",
+      "awayTeam": "CD Nacional",
+      "awayCrest": "logos/CD_Nacional.png",
+      "utcDate": "2027-01-24T15:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 567425,
@@ -15358,20 +15358,8 @@
       "homeCrest": "logos/CS_Mar\u00edtimo.png",
       "awayTeam": "FC Famalic\u00e3o",
       "awayCrest": "logos/FC_Famalic\u00e3o.png",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 567426,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 19,
-      "homeTeam": "Gil Vicente FC",
-      "homeCrest": "logos/Gil_Vicente_FC.png",
-      "awayTeam": "Sporting Clube de Braga",
-      "awayCrest": "logos/Sporting_Clube_de_Braga.png",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-24T15:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 567427,
@@ -15382,8 +15370,20 @@
       "homeCrest": "logos/Vit\u00f3ria_SC.png",
       "awayTeam": "Sporting Clube de Portugal",
       "awayCrest": "logos/Sporting_Clube_de_Portugal.png",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED"
+      "utcDate": "2027-01-24T18:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 567419,
+      "compCode": "PPL",
+      "compName": "Primeira Liga",
+      "matchday": 19,
+      "homeTeam": "CF Estrela da Amadora",
+      "homeCrest": "logos/CF_Estrela_da_Amadora.png",
+      "awayTeam": "FC Alverca",
+      "awayCrest": "logos/FC_Alverca.png",
+      "utcDate": "2027-01-24T20:30:00Z",
+      "status": "TIMED"
     },
     {
       "id": 567428,
