@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:59:56.372763+00:00",
+  "updated": "2027-01-01T03:39:00.481833+00:00",
   "matches": [
     {
       "id": 560724,
@@ -15314,18 +15314,6 @@
       "status": "TIMED"
     },
     {
-      "id": 567423,
-      "compCode": "PPL",
-      "compName": "Primeira Liga",
-      "matchday": 19,
-      "homeTeam": "Sport Lisboa e Benfica",
-      "homeCrest": "logos/Sport_Lisboa_e_Benfica.png",
-      "awayTeam": "Casa Pia AC",
-      "awayCrest": "logos/Casa_Pia_AC.png",
-      "utcDate": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
       "id": 567420,
       "compCode": "PPL",
       "compName": "Primeira Liga",
@@ -15383,6 +15371,18 @@
       "awayTeam": "FC Alverca",
       "awayCrest": "logos/FC_Alverca.png",
       "utcDate": "2027-01-24T20:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 567423,
+      "compCode": "PPL",
+      "compName": "Primeira Liga",
+      "matchday": 19,
+      "homeTeam": "Sport Lisboa e Benfica",
+      "homeCrest": "logos/Sport_Lisboa_e_Benfica.png",
+      "awayTeam": "Casa Pia AC",
+      "awayCrest": "logos/Casa_Pia_AC.png",
+      "utcDate": "2027-01-25T20:15:00Z",
       "status": "TIMED"
     },
     {
