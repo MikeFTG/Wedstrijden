@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:12:40.797715+00:00",
+  "updated": "2027-01-02T01:24:26.089336+00:00",
   "matches": [
     {
       "id": 560730,
@@ -10238,18 +10238,6 @@
       "status": "SCHEDULED"
     },
     {
-      "id": 559541,
-      "compCode": "FL1",
-      "compName": "Ligue 1",
-      "matchday": 20,
-      "homeTeam": "Paris FC",
-      "homeCrest": "logos/Paris_FC.png",
-      "awayTeam": "ES Troyes AC",
-      "awayCrest": "logos/ES_Troyes_AC.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
       "id": 559542,
       "compCode": "FL1",
       "compName": "Ligue 1",
@@ -10258,42 +10246,6 @@
       "homeCrest": "logos/Le_Mans_FC.png",
       "awayTeam": "Paris Saint-Germain FC",
       "awayCrest": "logos/Paris_Saint-Germain_FC.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 559543,
-      "compCode": "FL1",
-      "compName": "Ligue 1",
-      "matchday": 20,
-      "homeTeam": "FC Lorient",
-      "homeCrest": "logos/FC_Lorient.png",
-      "awayTeam": "Le Havre AC",
-      "awayCrest": "logos/Le_Havre_AC.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 559544,
-      "compCode": "FL1",
-      "compName": "Ligue 1",
-      "matchday": 20,
-      "homeTeam": "AJ Auxerre",
-      "homeCrest": "logos/AJ_Auxerre.png",
-      "awayTeam": "RC Strasbourg Alsace",
-      "awayCrest": "logos/RC_Strasbourg_Alsace.png",
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "id": 559545,
-      "compCode": "FL1",
-      "compName": "Ligue 1",
-      "matchday": 20,
-      "homeTeam": "Toulouse FC",
-      "homeCrest": "logos/Toulouse_FC.png",
-      "awayTeam": "AS Monaco FC",
-      "awayCrest": "logos/AS_Monaco_FC.png",
       "utcDate": "2027-02-13T00:00:00Z",
       "status": "SCHEDULED"
     },
@@ -10332,6 +10284,54 @@
       "awayCrest": "logos/Racing_Club_de_Lens.png",
       "utcDate": "2027-02-13T00:00:00Z",
       "status": "SCHEDULED"
+    },
+    {
+      "id": 559541,
+      "compCode": "FL1",
+      "compName": "Ligue 1",
+      "matchday": 20,
+      "homeTeam": "Paris FC",
+      "homeCrest": "logos/Paris_FC.png",
+      "awayTeam": "ES Troyes AC",
+      "awayCrest": "logos/ES_Troyes_AC.png",
+      "utcDate": "2027-02-13T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 559543,
+      "compCode": "FL1",
+      "compName": "Ligue 1",
+      "matchday": 20,
+      "homeTeam": "FC Lorient",
+      "homeCrest": "logos/FC_Lorient.png",
+      "awayTeam": "Le Havre AC",
+      "awayCrest": "logos/Le_Havre_AC.png",
+      "utcDate": "2027-02-13T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 559544,
+      "compCode": "FL1",
+      "compName": "Ligue 1",
+      "matchday": 20,
+      "homeTeam": "AJ Auxerre",
+      "homeCrest": "logos/AJ_Auxerre.png",
+      "awayTeam": "RC Strasbourg Alsace",
+      "awayCrest": "logos/RC_Strasbourg_Alsace.png",
+      "utcDate": "2027-02-13T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "id": 559545,
+      "compCode": "FL1",
+      "compName": "Ligue 1",
+      "matchday": 20,
+      "homeTeam": "Toulouse FC",
+      "homeCrest": "logos/Toulouse_FC.png",
+      "awayTeam": "AS Monaco FC",
+      "awayCrest": "logos/AS_Monaco_FC.png",
+      "utcDate": "2027-02-14T14:00:00Z",
+      "status": "TIMED"
     },
     {
       "id": 559531,
