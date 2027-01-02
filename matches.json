@@ -1,78 +1,6 @@
 {
-  "updated": "2027-01-02T07:59:42.562251+00:00",
+  "updated": "2027-01-02T15:13:04.445528+00:00",
   "matches": [
-    {
-      "id": 560730,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 19,
-      "homeTeam": "Brighton & Hove Albion FC",
-      "homeCrest": "logos/Brighton___Hove_Albion_FC.png",
-      "awayTeam": "Manchester United FC",
-      "awayCrest": "logos/Manchester_United_FC.png",
-      "utcDate": "2027-01-02T12:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560723,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 19,
-      "homeTeam": "Brentford FC",
-      "homeCrest": "logos/Brentford_FC.png",
-      "awayTeam": "Crystal Palace FC",
-      "awayCrest": "logos/Crystal_Palace_FC.png",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560725,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 19,
-      "homeTeam": "Arsenal FC",
-      "homeCrest": "logos/Arsenal_FC.png",
-      "awayTeam": "Ipswich Town FC",
-      "awayCrest": "logos/Ipswich_Town_FC.png",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560726,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 19,
-      "homeTeam": "Sunderland AFC",
-      "homeCrest": "logos/Sunderland_AFC.png",
-      "awayTeam": "Hull City AFC",
-      "awayCrest": "logos/Hull_City_AFC.png",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560727,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 19,
-      "homeTeam": "Liverpool FC",
-      "homeCrest": "logos/Liverpool_FC.png",
-      "awayTeam": "Coventry City FC",
-      "awayCrest": "logos/Coventry_City_FC.png",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 560729,
-      "compCode": "PL",
-      "compName": "Premier League",
-      "matchday": 19,
-      "homeTeam": "Nottingham Forest FC",
-      "homeCrest": "logos/Nottingham_Forest_FC.png",
-      "awayTeam": "Fulham FC",
-      "awayCrest": "logos/Fulham_FC.png",
-      "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED"
-    },
     {
       "id": 560722,
       "compCode": "PL",
@@ -4550,42 +4478,6 @@
       "status": "TIMED"
     },
     {
-      "id": 558473,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 17,
-      "homeTeam": "Cagliari Calcio",
-      "homeCrest": "logos/Cagliari_Calcio.png",
-      "awayTeam": "Genoa CFC",
-      "awayCrest": "logos/Genoa_CFC.png",
-      "utcDate": "2027-01-02T11:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 558474,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 17,
-      "homeTeam": "Torino FC",
-      "homeCrest": "logos/Torino_FC.png",
-      "awayTeam": "Venezia FC",
-      "awayCrest": "logos/Venezia_FC.png",
-      "utcDate": "2027-01-02T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "id": 558478,
-      "compCode": "SA",
-      "compName": "Serie A",
-      "matchday": 17,
-      "homeTeam": "ACF Fiorentina",
-      "homeCrest": "logos/ACF_Fiorentina.png",
-      "awayTeam": "SS Lazio",
-      "awayCrest": "logos/SS_Lazio.png",
-      "utcDate": "2027-01-02T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
       "id": 558471,
       "compCode": "SA",
       "compName": "Serie A",
@@ -7188,18 +7080,6 @@
       "awayCrest": "logos/Parma_Calcio_1913.png",
       "utcDate": "2027-05-30T00:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "id": 564807,
-      "compCode": "PD",
-      "compName": "La Liga",
-      "matchday": 18,
-      "homeTeam": "Rayo Vallecano de Madrid",
-      "homeCrest": "logos/Rayo_Vallecano_de_Madrid.png",
-      "awayTeam": "Club Atl\u00e9tico de Madrid",
-      "awayCrest": "logos/Club_Atl\u00e9tico_de_Madrid.png",
-      "utcDate": "2027-01-02T13:00:00Z",
-      "status": "TIMED"
     },
     {
       "id": 564800,
